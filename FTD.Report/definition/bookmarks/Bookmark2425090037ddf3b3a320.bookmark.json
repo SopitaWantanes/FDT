@@ -1,0 +1,1685 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.0.0/schema.json",
+  "displayName": "SIN FILTROS PRESUPUESTAL_HISTORICO",
+  "name": "Bookmark2425090037ddf3b3a320",
+  "options": {
+    "applyOnlyToTargetVisuals": true,
+    "targetVisualNames": [
+      "1228ced895e3cefa9188",
+      "476bbcfbcf5e1fac1e2d",
+      "4bdefb5f7cd9dadd20a8",
+      "678535321a663a605714",
+      "339bf29640d8cf93ff7e",
+      "c947e225356825435fb6",
+      "483e225376eb7c12fdb5",
+      "4ce3a8043b845aa87490",
+      "8048832578b8fa154536"
+    ]
+  },
+  "explorationState": {
+    "version": "1.3",
+    "activeSection": "ReportSectione66f9456156c877d3287",
+    "sections": {
+      "ReportSectione66f9456156c877d3287": {
+        "filters": {
+          "byExpr": [
+            {
+              "name": "Filter91899b79d677cb24e79d",
+              "type": "Categorical",
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "f",
+                    "Entity": "Fuente_Financiamiento",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "Not": {
+                        "Expression": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "f"
+                                    }
+                                  },
+                                  "Property": "fuente ffto"
+                                }
+                              }
+                            ],
+                            "Values": [
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              ]
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "expression": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fuente_Financiamiento"
+                    }
+                  },
+                  "Property": "fuente ffto"
+                }
+              },
+              "howCreated": 1
+            },
+            {
+              "name": "Filterad915304ce7dadc74aa2",
+              "type": "Categorical",
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "e",
+                    "Entity": "ESTADOHISTORICO",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "Not": {
+                        "Expression": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "e"
+                                    }
+                                  },
+                                  "Property": "ESTADO_CORTO_HISTORICO"
+                                }
+                              }
+                            ],
+                            "Values": [
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              ]
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "expression": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ESTADOHISTORICO"
+                    }
+                  },
+                  "Property": "ESTADO_CORTO_HISTORICO"
+                }
+              },
+              "howCreated": 1
+            },
+            {
+              "name": "Filter35b651115fce505b1bb7",
+              "type": "Categorical",
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "f",
+                    "Entity": "FASES_PRESUPUESTALES",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "Not": {
+                        "Expression": {
+                          "In": {
+                            "Expressions": [
+                              {
+                                "Column": {
+                                  "Expression": {
+                                    "SourceRef": {
+                                      "Source": "f"
+                                    }
+                                  },
+                                  "Property": "FASES_PRESUPUESTALES"
+                                }
+                              }
+                            ],
+                            "Values": [
+                              [
+                                {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              ]
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "expression": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FASES_PRESUPUESTALES"
+                    }
+                  },
+                  "Property": "FASES_PRESUPUESTALES"
+                }
+              },
+              "howCreated": 1
+            }
+          ]
+        },
+        "visualContainers": {
+          "560f382acd3d66bfe2de": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "23ce38991893ec99abdd": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "b951573130c82186d10e": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "2a16aa27ebad0da43ff4": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "8cf9154f15d0509d0856",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "FechayHoradeActulizacion"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "FechayHoradeActulizacion"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "888b7244366ca898deb4": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "52ffcdbccccf79c5eb4f": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "1deaf67c6d013e283924": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "05c6558fad58e7292c34": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "d7505627903ca9d9272f": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "6c90b1dbc6aa22775eff": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "e1c0efaa685244510074",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualCertificado"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualCertificado"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "2a9262c0b520a165b181": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "ebf050d8a32c9fcdbe49": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "8482bfbf2094932a525b",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoCertificadoentrePIM"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoCertificadoentrePIM"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "c3706c1637b652d32e7c": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "f2f7ac4600cdf6c0eec6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "916897e059aa7ce9e8cc",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoCompromisoAnualentrePIM"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoCompromisoAnualentrePIM"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "2a8b917aaa731e0cbebc": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "67cbd2505e428a882de2",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualCompromisoAnual"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualCompromisoAnual"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "0c6874a93965034c9950": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "2e1d52b319713c3283b2": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "7cf4ea329679745d0a0d",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoCompromisoMensualentrePIM"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoCompromisoMensualentrePIM"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "59f1c1999e1cc4ab1bb1": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "8b2069ffe081818a98d0",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualCompromisoMensual"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualCompromisoMensual"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "a6acaf37bb64c92eb87f": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "aeb614d4eac0ebec5f24": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "90feb65c4db0300b3c3c",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoDevengadolentrePIM"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoDevengadolentrePIM"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "9a8711d87e9be21f9255": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "7dceb840398cd1360b92",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualDevengado"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualDevengado"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "e277875d8fe15b1e45df": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "05e607bdc09633157fa7": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "702668a8d69c80ac501e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoGiradoentrePIM"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "RatioHistoricoGiradoentrePIM"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "85d4d4397c08ed35ae15": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "b39b79de6942885089c7",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualGirado"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "HistoricoAnualGirado"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "4d3c31e3328b18c7ef91": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "17bd794f856976eeaf73": {
+            "singleVisual": {
+              "visualType": "basicShape",
+              "objects": {}
+            }
+          },
+          "1228ced895e3cefa9188": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filter9e7ff462aa66afe638bf",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "AÑO"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "AÑO"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "76fa91df7315f856ff1e": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "6fbec9e90c21cce5e12f": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "3fdb40e9dd21188d5a26": {
+            "singleVisual": {
+              "visualType": "basicShape",
+              "objects": {}
+            }
+          },
+          "476bbcfbcf5e1fac1e2d": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filter32d562477300d25ec42b",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "FASES_PRESUPUESTALES"
+                        }
+                      },
+                      "Property": "FASES_PRESUPUESTALES"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "FASES_PRESUPUESTALES"
+                        }
+                      },
+                      "Property": "FASES_PRESUPUESTALES"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "c947e225356825435fb6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "4b0377803c067e7834a0",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricotodaslasfases"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "efb57dba093aa89c7536",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "DEPARTAMENTO_HISTORICO"
+                        }
+                      },
+                      "Property": "DEPARTAMENTO_HISTORICO"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "barChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricotodaslasfases"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "DEPARTAMENTO_HISTORICO"
+                        }
+                      },
+                      "Property": "DEPARTAMENTO_HISTORICO"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "483e225376eb7c12fdb5": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "7adfe390c92b0231ea5e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "AÑO"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "5a4db61f45a99adab6ea",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricotodaslasfases"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "e57b5fe9607a2c73ccc1",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricosoloPIM"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "lineClusteredColumnComboChart",
+              "objects": {},
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "AÑO"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "9f32f52da46cc1913982": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "db83c840d4de6b78d4f6": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "cfce9535e3a530060430",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "NombreFaseyañoHistorico"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "4ce3a8043b845aa87490": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "de2a205d455a5008a598",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricotodaslasfases"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "378410b10026e87e3784",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ESTADOHISTORICO"
+                        }
+                      },
+                      "Property": "ESTADO_CORTO_HISTORICO"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "donutChart",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricotodaslasfases"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ESTADOHISTORICO"
+                        }
+                      },
+                      "Property": "ESTADO_CORTO_HISTORICO"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "5f75d2404bee136e7cbe": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "49a408fd1bbc3fc65a4b": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "8ad0284aea6b33fdfac9": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "cf9658f9a6b3ee4bb831": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "5ea3572134734634c018",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricosoloPIMconSimbolo"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricosoloPIMconSimbolo"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "354d12b06078a31353c3": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "8048832578b8fa154536": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filterc69dd522cd3095ee24f1",
+                  "type": "Categorical",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "f",
+                        "Entity": "Fuente_Financiamiento",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "In": {
+                                "Expressions": [
+                                  {
+                                    "Column": {
+                                      "Expression": {
+                                        "SourceRef": {
+                                          "Source": "f"
+                                        }
+                                      },
+                                      "Property": "fuente ffto"
+                                    }
+                                  }
+                                ],
+                                "Values": [
+                                  [
+                                    {
+                                      "Literal": {
+                                        "Value": "null"
+                                      }
+                                    }
+                                  ]
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Fuente_Financiamiento"
+                        }
+                      },
+                      "Property": "fuente ffto"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "daeca7ad1300a1ad8802",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricotodaslasfases"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "funnel",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "AÑOS_HISTORICOS"
+                        }
+                      },
+                      "Property": "DinamicaHistoricotodaslasfases"
+                    }
+                  }
+                }
+              ],
+              "activeProjections": {
+                "Category": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Fuente_Financiamiento"
+                        }
+                      },
+                      "Property": "fuente ffto"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "92fa92d0d196ae697346": {
+            "singleVisual": {
+              "visualType": "basicShape",
+              "objects": {}
+            }
+          },
+          "f5e9b44a4d5f8bea9d6a": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "4bdefb5f7cd9dadd20a8": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filterc81e4a3f5289e05caa6d",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Fuente_Financiamiento"
+                        }
+                      },
+                      "Property": "fuente ffto"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Fuente_Financiamiento"
+                        }
+                      },
+                      "Property": "fuente ffto"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "d67425c953a494b0068c": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "f711210d30cea9d4252c": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "274d5ddcef94f7e7ba5f": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "7b98605efc05cf4085a2": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "91d6f775c1a32f585a9c": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "8dc90743fc7f33892f1b": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "e4e0b521be64ecf12613": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "01a8211ec007b03bc0be",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "NumerodeDepartementosHistorico"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "NumerodeDepartementosHistorico"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "60d587458ee2f57ae8bb": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "372950600a007c2c9434",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "NumerodeInversionesHistorico"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {},
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "NumerodeInversionesHistorico"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "971b25a7499c4fc49e62": {
+            "singleVisual": {
+              "visualType": "basicShape",
+              "objects": {}
+            }
+          },
+          "6d346346910945d858db": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "678535321a663a605714": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filter628701c2ec55d34358b3",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "DEPARTAMENTO_HISTORICO"
+                        }
+                      },
+                      "Property": "DEPARTAMENTO_HISTORICO"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "slicer",
+              "objects": {
+                "merge": {
+                  "data": [
+                    {
+                      "properties": {
+                        "mode": {
+                          "expr": {
+                            "Literal": {
+                              "Value": "'Dropdown'"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              "activeProjections": {
+                "Values": [
+                  {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "DEPARTAMENTO_HISTORICO"
+                        }
+                      },
+                      "Property": "DEPARTAMENTO_HISTORICO"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "dbcf28095d431bc49474": {
+            "singleVisual": {
+              "visualType": "basicShape",
+              "objects": {}
+            }
+          },
+          "684dbcf295752e709e7e": {
+            "singleVisual": {
+              "visualType": "textbox",
+              "objects": {}
+            }
+          },
+          "339bf29640d8cf93ff7e": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filter4b410e12bfddcf58d5c0",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ESTADOHISTORICO"
+                        }
+                      },
+                      "Property": "ESTADO_CORTO_HISTORICO"
+                    }
+                  },
+                  "howCreated": 0
+                },
+                {
+                  "name": "7d0cdeae78c24db12c52",
+                  "type": "Categorical",
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ESTADO_HISTORICO_IMAGEN"
+                        }
+                      },
+                      "Property": "ImagenEstadoHistorico"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "ChicletSlicer1448559807354",
+              "objects": {}
+            }
+          },
+          "2b5b85e7788add548efa": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "4564da4840e074689018",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "NombreFaseyañoHistorico"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "a02acb8c1bdd26110ed4": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "d203a9050a5b3d6a0098",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "NombreFaseyañoHistorico"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "b19721589c916c8c2d98": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "7b873b872634304e8b1e",
+                  "type": "Advanced",
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Metricas"
+                        }
+                      },
+                      "Property": "NombreFaseyañoHistorico"
+                    }
+                  },
+                  "howCreated": 0
+                }
+              ]
+            },
+            "singleVisual": {
+              "visualType": "card",
+              "objects": {}
+            }
+          },
+          "99bc1cfb6ccfc67c64bd": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          },
+          "b8457bfd49feb4ba2179": {
+            "singleVisual": {
+              "visualType": "image",
+              "objects": {}
+            }
+          }
+        }
+      }
+    },
+    "objects": {
+      "merge": {
+        "outspacePane": [
+          {
+            "properties": {
+              "expanded": {
+                "expr": {
+                  "Literal": {
+                    "Value": "true"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+table Fuente_Financiamiento
+	lineageTag: e21f39c0-cc8c-4582-b4cc-a7149d440957
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ea25169-b706-4855-8404-05806d42de22
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column fuente_financ
+		dataType: int64
+		formatString: 0
+		lineageTag: 10994698-58cc-4c8c-8845-fea8448a5655
+		summarizeBy: none
+		sourceColumn: fuente_financ
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'fuente ffto'
+		dataType: string
+		lineageTag: c1030869-a253-439f-bc33-5599caf1cc6a
+		summarizeBy: none
+		sourceColumn: fuente ffto
+
+		annotation SummarizationSetBy = Automatic
+
+	column FUNTE_FINANCIAMIENTO_COMPLETO
+		dataType: string
+		lineageTag: aec9a11a-8d06-4438-871f-566d0d4f7fb4
+		summarizeBy: none
+		sourceColumn: FUNTE_FINANCIAMIENTO_COMPLETO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fuente_Financiamiento-63b745e2-fc07-4af2-a5b5-73405eefa29e = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Fuente_Financiamiento_Table = Origen{[Item="Fuente_Financiamiento",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Fuente_Financiamiento_Table,{{"ID", Int64.Type}, {"fuente_financ", Int64.Type}, {"fuente ffto", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

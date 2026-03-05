@@ -1,0 +1,1418 @@
+table Modulo_Presupuestal
+	lineageTag: 9e08f75d-7ab3-4248-9c75-5e60f637757e
+
+	column Clasificador_SecFunpunto
+		dataType: string
+		lineageTag: 6886522f-02a0-44d2-a238-f71fc4f51de4
+		summarizeBy: none
+		sourceColumn: Clasificador_SecFunpunto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Clasificador_SecFun
+		dataType: string
+		lineageTag: bd76d8f7-04c9-4863-93e6-0033c1913ad4
+		summarizeBy: none
+		sourceColumn: Clasificador_SecFun
+
+		annotation SummarizationSetBy = Automatic
+
+	column clasificador
+		dataType: string
+		lineageTag: d4d23762-aed2-480a-8398-b286dc5ff9a2
+		summarizeBy: none
+		sourceColumn: clasificador
+
+		annotation SummarizationSetBy = Automatic
+
+	column ano_eje
+		dataType: int64
+		formatString: 0
+		lineageTag: 5fd8e7f9-a71c-4f94-839e-a93bf8ff0bf9
+		summarizeBy: sum
+		sourceColumn: ano_eje
+
+		annotation SummarizationSetBy = Automatic
+
+	column sec_ejec
+		dataType: int64
+		formatString: 0
+		lineageTag: 57a42262-2de2-4157-a694-bed9cb1b75fb
+		summarizeBy: sum
+		sourceColumn: sec_ejec
+
+		annotation SummarizationSetBy = Automatic
+
+	column pliego
+		dataType: int64
+		formatString: 0
+		lineageTag: c77932d2-cd83-41b8-be62-fb611cfeb8da
+		summarizeBy: sum
+		sourceColumn: pliego
+
+		annotation SummarizationSetBy = Automatic
+
+	column ejecutora
+		dataType: int64
+		formatString: 0
+		lineageTag: 9223ac42-cb7a-4d87-ba49-8da3c322dd73
+		summarizeBy: sum
+		sourceColumn: ejecutora
+
+		annotation SummarizationSetBy = Automatic
+
+	column sec_func
+		dataType: int64
+		formatString: 0
+		lineageTag: 213b06dd-037d-4609-b164-7d757c2fa10d
+		summarizeBy: sum
+		sourceColumn: sec_func
+
+		annotation SummarizationSetBy = Automatic
+
+	column programa
+		dataType: int64
+		formatString: 0
+		lineageTag: de28b524-f92e-4683-b085-d44378b4038f
+		summarizeBy: sum
+		sourceColumn: programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column prod_pry
+		dataType: int64
+		formatString: 0
+		lineageTag: aced7a60-8a6f-484b-9231-6e52199182ef
+		summarizeBy: none
+		sourceColumn: prod_pry
+
+		annotation SummarizationSetBy = Automatic
+
+	column act_ai_obra
+		dataType: int64
+		formatString: 0
+		lineageTag: 58337a23-a061-4df1-9fce-6ab8bb27d17f
+		summarizeBy: sum
+		sourceColumn: act_ai_obra
+
+		annotation SummarizationSetBy = Automatic
+
+	column funcion
+		dataType: int64
+		formatString: 0
+		lineageTag: 370ac402-47df-4911-b35b-b19152ca9a87
+		summarizeBy: sum
+		sourceColumn: funcion
+
+		annotation SummarizationSetBy = Automatic
+
+	column division_func
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a7d648c-d83a-4145-956b-a67b3627073c
+		summarizeBy: sum
+		sourceColumn: division_func
+
+		annotation SummarizationSetBy = Automatic
+
+	column grupo_func
+		dataType: int64
+		formatString: 0
+		lineageTag: 38843296-8929-4a39-be94-8ddce86beddf
+		summarizeBy: sum
+		sourceColumn: grupo_func
+
+		annotation SummarizationSetBy = Automatic
+
+	column meta
+		dataType: int64
+		formatString: 0
+		lineageTag: b772d087-ff28-4b95-8a8b-a369394559be
+		summarizeBy: sum
+		sourceColumn: meta
+
+		annotation SummarizationSetBy = Automatic
+
+	column finalidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 52df2fe5-4a80-4fd3-bb83-cd13aa9fcdca
+		summarizeBy: sum
+		sourceColumn: finalidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidad_medida
+		dataType: int64
+		formatString: 0
+		lineageTag: 0eb4d4e4-af4f-4f3c-97c5-b17d90cd8f33
+		summarizeBy: sum
+		sourceColumn: unidad_medida
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad
+		dataType: double
+		lineageTag: 5ca482c4-8220-4c64-8e0a-86ba05ea6c27
+		summarizeBy: sum
+		sourceColumn: cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Depa
+		dataType: int64
+		formatString: 0
+		lineageTag: 771eb9c7-de68-4ebd-903e-c8d48441b483
+		summarizeBy: sum
+		sourceColumn: Depa
+
+		annotation SummarizationSetBy = Automatic
+
+	column provincia
+		dataType: int64
+		formatString: 0
+		lineageTag: 405c016f-9d5e-4161-be28-f66852c22daa
+		summarizeBy: sum
+		sourceColumn: provincia
+
+		annotation SummarizationSetBy = Automatic
+
+	column distrito
+		dataType: int64
+		formatString: 0
+		lineageTag: b9e28732-8a26-49de-89f9-d924c664252a
+		summarizeBy: sum
+		sourceColumn: distrito
+
+		annotation SummarizationSetBy = Automatic
+
+	column origen
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e8a50d2-207f-4e04-9d95-21f01af46296
+		summarizeBy: sum
+		sourceColumn: origen
+
+		annotation SummarizationSetBy = Automatic
+
+	column fuente_financ_agregada
+		dataType: int64
+		formatString: 0
+		lineageTag: ac84bc03-9fb6-412a-a75d-2a01dccfdaa2
+		summarizeBy: sum
+		sourceColumn: fuente_financ_agregada
+
+		annotation SummarizationSetBy = Automatic
+
+	column fuente_financ
+		dataType: int64
+		formatString: 0
+		lineageTag: 630c5434-3fb4-4aa2-a3b8-82d6b60809a5
+		summarizeBy: sum
+		sourceColumn: fuente_financ
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_recurso
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b707729-89dc-45e3-b9ad-eed43df4233a
+		summarizeBy: sum
+		sourceColumn: tipo_recurso
+
+		annotation SummarizationSetBy = Automatic
+
+	column categ_gasto
+		dataType: int64
+		formatString: 0
+		lineageTag: 7c18d3ff-950f-46d2-880e-22744e0d7ee2
+		summarizeBy: sum
+		sourceColumn: categ_gasto
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_transaccion
+		dataType: int64
+		formatString: 0
+		lineageTag: 23d6a0d3-0d99-4ec7-9e8f-2f33569aff72
+		summarizeBy: sum
+		sourceColumn: tipo_transaccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column generica
+		dataType: int64
+		formatString: 0
+		lineageTag: ced961ef-ce69-43f1-98db-0572657a7963
+		summarizeBy: sum
+		sourceColumn: generica
+
+		annotation SummarizationSetBy = Automatic
+
+	column subgenerica
+		dataType: int64
+		formatString: 0
+		lineageTag: 35499179-882b-4a76-a4ec-3eb4de0b3152
+		summarizeBy: sum
+		sourceColumn: subgenerica
+
+		annotation SummarizationSetBy = Automatic
+
+	column subgenerica_det
+		dataType: int64
+		formatString: 0
+		lineageTag: bca55361-1392-47c5-8bba-c79fcd7baec2
+		summarizeBy: sum
+		sourceColumn: subgenerica_det
+
+		annotation SummarizationSetBy = Automatic
+
+	column especifica
+		dataType: int64
+		formatString: 0
+		lineageTag: dc729c20-b4b8-4cc3-b38c-ed1788ed48d7
+		summarizeBy: sum
+		sourceColumn: especifica
+
+		annotation SummarizationSetBy = Automatic
+
+	column especifica_det
+		dataType: int64
+		formatString: 0
+		lineageTag: d20f7211-c458-4f3b-8a10-55ed0f592122
+		summarizeBy: sum
+		sourceColumn: especifica_det
+
+		annotation SummarizationSetBy = Automatic
+
+	column presupuesto
+		dataType: int64
+		formatString: 0
+		lineageTag: 18469615-6ff4-4829-81f9-886e47950569
+		summarizeBy: sum
+		sourceColumn: presupuesto
+
+		annotation SummarizationSetBy = Automatic
+
+	column modificacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 34b51fe5-4cac-4a5c-b28e-39e4125c86a4
+		summarizeBy: sum
+		sourceColumn: modificacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column pim
+		dataType: int64
+		formatString: "S/"\ #,0;-"S/"\ #,0;"S/"\ #,0
+		lineageTag: 3b96e85c-5fc2-48c6-a9b6-523596525fbf
+		summarizeBy: sum
+		sourceColumn: pim
+
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-PE"}
+
+	column cert_01
+		dataType: double
+		lineageTag: 56a6b324-5346-4755-803e-77d065e7824e
+		summarizeBy: sum
+		sourceColumn: cert_01
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_02
+		dataType: double
+		lineageTag: 0181f532-3807-470b-823e-4b38b74d14d4
+		summarizeBy: sum
+		sourceColumn: cert_02
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_03
+		dataType: double
+		lineageTag: 9422eaf6-5fc5-49e1-9281-244393022fca
+		summarizeBy: sum
+		sourceColumn: cert_03
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_04
+		dataType: double
+		lineageTag: 6a93f537-5b4d-4f65-bf0a-d3dbd9730737
+		summarizeBy: sum
+		sourceColumn: cert_04
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_05
+		dataType: double
+		lineageTag: b996b7ea-282b-483f-9d01-a94161ffe817
+		summarizeBy: sum
+		sourceColumn: cert_05
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_06
+		dataType: int64
+		formatString: 0
+		lineageTag: c731022f-83c7-4958-91da-73cb38b7e01a
+		summarizeBy: sum
+		sourceColumn: cert_06
+
+		annotation SummarizationSetBy = Automatic
+
+	column cert_07
+		dataType: int64
+		formatString: 0
+		lineageTag: 385ee251-429b-4c7c-9a7b-7aa5b5ff27d4
+		summarizeBy: sum
+		sourceColumn: cert_07
+
+		annotation SummarizationSetBy = Automatic
+
+	column cert_08
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d47f425-14b3-4366-80ff-df7b3d5f6c34
+		summarizeBy: sum
+		sourceColumn: cert_08
+
+		annotation SummarizationSetBy = Automatic
+
+	column cert_09
+		dataType: int64
+		formatString: 0
+		lineageTag: 47c387a2-ebbc-485e-9645-d67ed76b17d6
+		summarizeBy: sum
+		sourceColumn: cert_09
+
+		annotation SummarizationSetBy = Automatic
+
+	column cert_10
+		dataType: int64
+		formatString: 0
+		lineageTag: 909377a5-329c-4cec-b4d6-816fcef85785
+		summarizeBy: sum
+		sourceColumn: cert_10
+
+		annotation SummarizationSetBy = Automatic
+
+	column cert_11
+		dataType: int64
+		formatString: 0
+		lineageTag: 12bff0bd-9378-4de2-979e-23127cf08f17
+		summarizeBy: sum
+		sourceColumn: cert_11
+
+		annotation SummarizationSetBy = Automatic
+
+	column cert_12
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d1d5b6c-c597-4c52-9f42-1ae52ed364e9
+		summarizeBy: sum
+		sourceColumn: cert_12
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_certificado
+		dataType: double
+		lineageTag: 84222950-78fd-4639-9d3d-1099ed8a9c3b
+		summarizeBy: sum
+		sourceColumn: total_certificado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column saldo_certificado
+		dataType: double
+		lineageTag: d39e98d1-8694-4c02-b9ef-b8eabd90fc3f
+		summarizeBy: sum
+		sourceColumn: saldo_certificado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column porcentaje_certificado
+		dataType: double
+		lineageTag: 4f6c4eaa-b1b2-424a-861c-0f9b58386c17
+		summarizeBy: sum
+		sourceColumn: porcentaje_certificado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ca_01
+		dataType: double
+		lineageTag: fa3d0b32-4d0a-4c8f-9459-b0e2696ac29c
+		summarizeBy: sum
+		sourceColumn: ca_01
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ca_02
+		dataType: double
+		lineageTag: 80287973-708a-41c1-984a-d6ca74e8c8f1
+		summarizeBy: sum
+		sourceColumn: ca_02
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ca_03
+		dataType: double
+		lineageTag: 204622a1-ca88-4eba-8e2b-7923526ab241
+		summarizeBy: sum
+		sourceColumn: ca_03
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ca_04
+		dataType: double
+		lineageTag: dbcfe726-28c7-416f-a9ee-50045721bc95
+		summarizeBy: sum
+		sourceColumn: ca_04
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ca_05
+		dataType: double
+		lineageTag: 5bc14933-f724-4f9f-8f5a-e23f84c866ba
+		summarizeBy: sum
+		sourceColumn: ca_05
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ca_06
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b4b13a0-cbee-457a-a7ca-138cefd815fe
+		summarizeBy: sum
+		sourceColumn: ca_06
+
+		annotation SummarizationSetBy = Automatic
+
+	column ca_07
+		dataType: int64
+		formatString: 0
+		lineageTag: fbc3e878-624e-450d-9599-fcd0ed5132f5
+		summarizeBy: sum
+		sourceColumn: ca_07
+
+		annotation SummarizationSetBy = Automatic
+
+	column ca_08
+		dataType: int64
+		formatString: 0
+		lineageTag: 572cf56b-eb1f-409b-8e65-00cc765b7464
+		summarizeBy: sum
+		sourceColumn: ca_08
+
+		annotation SummarizationSetBy = Automatic
+
+	column ca_09
+		dataType: int64
+		formatString: 0
+		lineageTag: 19ff8c55-8d56-40de-ba5f-f0bc09cfcf05
+		summarizeBy: sum
+		sourceColumn: ca_09
+
+		annotation SummarizationSetBy = Automatic
+
+	column ca_10
+		dataType: int64
+		formatString: 0
+		lineageTag: 1cab56ae-78a9-4616-9a32-5063748bfa9d
+		summarizeBy: sum
+		sourceColumn: ca_10
+
+		annotation SummarizationSetBy = Automatic
+
+	column ca_11
+		dataType: int64
+		formatString: 0
+		lineageTag: 135592cc-cc2f-468a-9ab4-8ff7549ffe7c
+		summarizeBy: sum
+		sourceColumn: ca_11
+
+		annotation SummarizationSetBy = Automatic
+
+	column ca_12
+		dataType: int64
+		formatString: 0
+		lineageTag: d025adeb-b691-4e67-a491-6a13338fcb22
+		summarizeBy: sum
+		sourceColumn: ca_12
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_compromiso_anual
+		dataType: double
+		lineageTag: 47f75b16-a7b0-4a3c-b0f9-d4f710c53afd
+		summarizeBy: sum
+		sourceColumn: total_compromiso_anual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column saldo_compromiso_anual
+		dataType: double
+		lineageTag: 860d4a80-9f8a-441b-88d0-6757694afd98
+		summarizeBy: sum
+		sourceColumn: saldo_compromiso_anual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column porcentaje_compromiso_anual
+		dataType: double
+		lineageTag: ba8951c0-4733-4935-8a63-06942857e2dd
+		summarizeBy: sum
+		sourceColumn: porcentaje_compromiso_anual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cm_01
+		dataType: double
+		lineageTag: 9348e38d-61dc-4b78-85fe-1d022e4e8fe7
+		summarizeBy: sum
+		sourceColumn: cm_01
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cm_02
+		dataType: double
+		lineageTag: 3da8c190-511a-4d37-8b19-31a39f545e1a
+		summarizeBy: sum
+		sourceColumn: cm_02
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cm_03
+		dataType: double
+		lineageTag: 23c93037-27c7-4c30-a6d5-687be8f3e948
+		summarizeBy: sum
+		sourceColumn: cm_03
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cm_04
+		dataType: double
+		lineageTag: 9f5b6e6c-6cd9-42fc-be3e-2310e3d23729
+		summarizeBy: sum
+		sourceColumn: cm_04
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cm_05
+		dataType: double
+		lineageTag: c4c18f0d-5b58-48b1-94c2-27ae346d287c
+		summarizeBy: sum
+		sourceColumn: cm_05
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cm_06
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f323d35-317b-4365-abf9-f43e2b842451
+		summarizeBy: sum
+		sourceColumn: cm_06
+
+		annotation SummarizationSetBy = Automatic
+
+	column cm_07
+		dataType: int64
+		formatString: 0
+		lineageTag: 963bd988-a7fe-42ee-81a4-0456ed308f94
+		summarizeBy: sum
+		sourceColumn: cm_07
+
+		annotation SummarizationSetBy = Automatic
+
+	column cm_08
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ec0e93f-e2e2-4373-8126-87eb7b983f13
+		summarizeBy: sum
+		sourceColumn: cm_08
+
+		annotation SummarizationSetBy = Automatic
+
+	column cm_09
+		dataType: int64
+		formatString: 0
+		lineageTag: a607d9a8-b263-4b61-b4d9-be80aa1fd506
+		summarizeBy: sum
+		sourceColumn: cm_09
+
+		annotation SummarizationSetBy = Automatic
+
+	column cm_10
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c7af15d-4fb1-46c2-9b8e-095a5ed027bb
+		summarizeBy: sum
+		sourceColumn: cm_10
+
+		annotation SummarizationSetBy = Automatic
+
+	column cm_11
+		dataType: int64
+		formatString: 0
+		lineageTag: 249e4eaf-0f64-47f5-9934-2c4c071f25b4
+		summarizeBy: sum
+		sourceColumn: cm_11
+
+		annotation SummarizationSetBy = Automatic
+
+	column cm_12
+		dataType: int64
+		formatString: 0
+		lineageTag: d6066f95-b26d-4de9-8f04-2d7d2372cbdd
+		summarizeBy: sum
+		sourceColumn: cm_12
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_compromiso_mensual
+		dataType: double
+		lineageTag: 35c9cbe4-fd2b-4920-bab9-6d6627ff596f
+		summarizeBy: sum
+		sourceColumn: total_compromiso_mensual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column saldo_compromiso_mensual
+		dataType: double
+		lineageTag: a722184c-86cb-4700-a3bb-8481d22dd3aa
+		summarizeBy: sum
+		sourceColumn: saldo_compromiso_mensual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column porcentaje_compromiso_mensual
+		dataType: double
+		lineageTag: 74c552a9-2be4-4b16-8777-e3601d6b787a
+		summarizeBy: sum
+		sourceColumn: porcentaje_compromiso_mensual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_01
+		dataType: double
+		lineageTag: 47fae608-e3c4-41f9-92ee-74b46fdbdd14
+		summarizeBy: sum
+		sourceColumn: dev_01
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_02
+		dataType: double
+		lineageTag: 91a9c9fa-fae6-49cc-a5e9-3b42dc8a7dc0
+		summarizeBy: sum
+		sourceColumn: dev_02
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_03
+		dataType: double
+		lineageTag: e39a35df-d75c-454e-a11a-91c14809a484
+		summarizeBy: sum
+		sourceColumn: dev_03
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_04
+		dataType: double
+		lineageTag: 0ffbae7c-d8af-4625-9f73-6621b57e3f5d
+		summarizeBy: sum
+		sourceColumn: dev_04
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_05
+		dataType: double
+		lineageTag: 559db592-7309-4ce9-8000-49fadaec9c24
+		summarizeBy: sum
+		sourceColumn: dev_05
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_06
+		dataType: int64
+		formatString: 0
+		lineageTag: 847a21e5-3b6e-427e-b729-bd7c01511082
+		summarizeBy: sum
+		sourceColumn: dev_06
+
+		annotation SummarizationSetBy = Automatic
+
+	column dev_07
+		dataType: int64
+		formatString: 0
+		lineageTag: d6d1728e-4cd2-41fa-a613-1930db70aa01
+		summarizeBy: sum
+		sourceColumn: dev_07
+
+		annotation SummarizationSetBy = Automatic
+
+	column dev_08
+		dataType: int64
+		formatString: 0
+		lineageTag: f0c22b7b-07a4-4a3a-9d9a-df4cf4850eef
+		summarizeBy: sum
+		sourceColumn: dev_08
+
+		annotation SummarizationSetBy = Automatic
+
+	column dev_09
+		dataType: int64
+		formatString: 0
+		lineageTag: 8790e38c-688e-4fb3-9bbe-100d881dc004
+		summarizeBy: sum
+		sourceColumn: dev_09
+
+		annotation SummarizationSetBy = Automatic
+
+	column dev_10
+		dataType: int64
+		formatString: 0
+		lineageTag: 06744ba1-cf59-4ddb-bf4a-aff4c3a85211
+		summarizeBy: sum
+		sourceColumn: dev_10
+
+		annotation SummarizationSetBy = Automatic
+
+	column dev_11
+		dataType: int64
+		formatString: 0
+		lineageTag: de8d20de-75b1-4eb3-a497-cc2558e277f0
+		summarizeBy: sum
+		sourceColumn: dev_11
+
+		annotation SummarizationSetBy = Automatic
+
+	column dev_12
+		dataType: int64
+		formatString: 0
+		lineageTag: 44784809-3bfe-4cac-a571-428f3eda7ce9
+		summarizeBy: sum
+		sourceColumn: dev_12
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_devengado
+		dataType: double
+		lineageTag: f243cc24-1b8b-4bec-b1b4-f1bc577a648a
+		summarizeBy: sum
+		sourceColumn: total_devengado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column saldo_devengado
+		dataType: double
+		lineageTag: 4f01453f-c07e-499c-b859-708ece4639de
+		summarizeBy: sum
+		sourceColumn: saldo_devengado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column porcentaje_devengado
+		dataType: double
+		lineageTag: 6b9f7663-8c88-4941-ac7d-0c0d8644b17d
+		summarizeBy: sum
+		sourceColumn: porcentaje_devengado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PIM-CERT
+		dataType: double
+		lineageTag: 54d4afd5-80da-456d-a029-4912ffc812f5
+		summarizeBy: sum
+		sourceColumn: PIM-CERT
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CERT-COMP
+		dataType: double
+		lineageTag: 908eb6cc-f6d0-46ac-80ef-dfee68697143
+		summarizeBy: sum
+		sourceColumn: CERT-COMP
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PIM-DEV
+		dataType: double
+		lineageTag: 01be3a5b-f591-43ee-8036-5ff0c1754f19
+		summarizeBy: sum
+		sourceColumn: PIM-DEV
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Estado
+		dataType: string
+		lineageTag: 21abd350-3690-4401-b839-3cfdb317b757
+		summarizeBy: none
+		sourceColumn: Estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Nombre del Clasificador'
+		dataType: string
+		lineageTag: 9b3dfa9e-3666-4aa2-be86-dd8de59dc9fc
+		summarizeBy: none
+		sourceColumn: Nombre del Clasificador
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Categoria de Gasto'
+		dataType: string
+		lineageTag: f0f12159-59de-485e-bcde-ef029008ca71
+		summarizeBy: none
+		sourceColumn: Categoria de Gasto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Instancia_Responsable
+		dataType: string
+		lineageTag: 2f7f9028-0d7d-445e-b354-dae30dfb720c
+		summarizeBy: none
+		sourceColumn: Instancia_Responsable
+
+		annotation SummarizationSetBy = Automatic
+
+	column Departamento
+		dataType: string
+		lineageTag: 2755c932-201a-4b89-a62f-d3a11f9bd0d9
+		summarizeBy: none
+		sourceColumn: Departamento
+
+		annotation SummarizationSetBy = Automatic
+
+	column Provincia2
+		dataType: string
+		lineageTag: f6dde25d-57af-48c7-a62e-a2b39460338c
+		summarizeBy: none
+		sourceColumn: Provincia2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Distrito3
+		dataType: string
+		lineageTag: 8b11b6be-e2c7-4a17-8d81-eb1d1bb9ce1d
+		summarizeBy: none
+		sourceColumn: Distrito3
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre_Generica
+		dataType: string
+		lineageTag: 7536a8da-1bbf-422a-adb1-23e396c6047a
+		summarizeBy: none
+		sourceColumn: Nombre_Generica
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nombre_Subgenerica
+		dataType: string
+		lineageTag: 6c39b49f-ec46-4fe9-86d6-7983b87e60b2
+		summarizeBy: none
+		sourceColumn: Nombre_Subgenerica
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fuente de Financiamiento'
+		dataType: string
+		lineageTag: b379da85-5228-42d0-8a48-690b918a1e15
+		summarizeBy: none
+		sourceColumn: Fuente de Financiamiento
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Por clasificador según la inversión'
+		dataType: string
+		lineageTag: fd7a603c-b573-4941-be0e-0e5acd334c1b
+		summarizeBy: none
+		sourceColumn: Por clasificador según la inversión
+
+		annotation SummarizationSetBy = Automatic
+
+	column dev_01_acum
+		dataType: double
+		lineageTag: acc9f1d0-7a31-4a54-804a-ba9f7a3c91dc
+		summarizeBy: sum
+		sourceColumn: dev_01_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_02_acum
+		dataType: double
+		lineageTag: 30f3a6fd-25ff-47e8-983d-8483e3e816e0
+		summarizeBy: sum
+		sourceColumn: dev_02_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_03_acum
+		dataType: double
+		lineageTag: 99e3d776-944f-4fea-9e23-64cdf2764314
+		summarizeBy: sum
+		sourceColumn: dev_03_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_04_acum
+		dataType: double
+		lineageTag: 7c368038-e280-4548-a2ef-97da52a02112
+		summarizeBy: sum
+		sourceColumn: dev_04_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_05_acum
+		dataType: double
+		lineageTag: ce38d1e1-386a-449d-a815-8aecbc1e5e72
+		summarizeBy: sum
+		sourceColumn: dev_05_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_06_acum
+		dataType: double
+		lineageTag: 6691f7da-e8b7-49d3-ae99-667d0ffd5ddd
+		summarizeBy: sum
+		sourceColumn: dev_06_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_07_acum
+		dataType: double
+		lineageTag: 24571659-4117-4eae-8b07-e01507c9e2fa
+		summarizeBy: sum
+		sourceColumn: dev_07_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_08_acum
+		dataType: double
+		lineageTag: 883ccef7-26a1-4274-89a4-3389e8746e29
+		summarizeBy: sum
+		sourceColumn: dev_08_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_09_acum
+		dataType: double
+		lineageTag: 367037e2-9f32-4b21-8e36-28056f5970d7
+		summarizeBy: sum
+		sourceColumn: dev_09_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_10_acum
+		dataType: double
+		lineageTag: 197bfb72-165d-4722-a29e-9b3ccb247b07
+		summarizeBy: sum
+		sourceColumn: dev_10_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_11_acum
+		dataType: double
+		lineageTag: e228052f-5d1c-4e0b-847f-4904d0676716
+		summarizeBy: sum
+		sourceColumn: dev_11_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dev_12_acum
+		dataType: double
+		lineageTag: 3eb171bb-cd01-440f-90f9-449d3cfb1ea0
+		summarizeBy: sum
+		sourceColumn: dev_12_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_01_acum
+		dataType: double
+		lineageTag: b29579e1-d0dc-48de-a79e-d9b897b9bed3
+		summarizeBy: sum
+		sourceColumn: cert_01_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_02_acum
+		dataType: double
+		lineageTag: a1b79aa3-486b-4df5-acd8-7056ca4be8dc
+		summarizeBy: sum
+		sourceColumn: cert_02_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_03_acum
+		dataType: double
+		lineageTag: 8806f790-5be9-4fdd-aa64-fa2cec177f3b
+		summarizeBy: sum
+		sourceColumn: cert_03_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_04_acum
+		dataType: double
+		lineageTag: e4fd5b53-3789-474f-9949-a7c6007809ce
+		summarizeBy: sum
+		sourceColumn: cert_04_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_05_acum
+		dataType: double
+		lineageTag: b92de707-1fec-4513-986b-8ff8a24c6ae5
+		summarizeBy: sum
+		sourceColumn: cert_05_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_06_acum
+		dataType: double
+		lineageTag: aeb6e341-a488-446d-8e56-ea8716af0894
+		summarizeBy: sum
+		sourceColumn: cert_06_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_07_acum
+		dataType: double
+		lineageTag: db3f7ee1-fcbd-499d-9617-b7de5eb4b0ef
+		summarizeBy: sum
+		sourceColumn: cert_07_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_08_acum
+		dataType: double
+		lineageTag: 8b3c5703-3df8-4347-a97f-a43f9f803536
+		summarizeBy: sum
+		sourceColumn: cert_08_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_09_acum
+		dataType: double
+		lineageTag: 3e3f0c8e-c113-4867-afed-94de5c0753a5
+		summarizeBy: sum
+		sourceColumn: cert_09_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_10_acum
+		dataType: double
+		lineageTag: bac6154a-34e9-4fd7-a444-a028a4a7a086
+		summarizeBy: sum
+		sourceColumn: cert_10_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_11_acum
+		dataType: double
+		lineageTag: 96a1fa80-f8d0-4a1e-ae89-1578d68697f5
+		summarizeBy: sum
+		sourceColumn: cert_11_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cert_12_acum
+		dataType: double
+		lineageTag: a765390b-55df-4301-a65e-41acccf0bef2
+		summarizeBy: sum
+		sourceColumn: cert_12_acum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gir_01
+		dataType: double
+		lineageTag: 46b06c07-5522-45ba-b7db-6c4652df6ef3
+		summarizeBy: sum
+		sourceColumn: gir_01
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gir_02
+		dataType: double
+		lineageTag: eea50614-97a7-4edd-a477-ededeadeb009
+		summarizeBy: sum
+		sourceColumn: gir_02
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gir_03
+		dataType: double
+		lineageTag: eb4dd309-666e-45a8-b60b-b53e5a2b5b77
+		summarizeBy: sum
+		sourceColumn: gir_03
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gir_04
+		dataType: double
+		lineageTag: 30639ef0-1612-4e2e-818f-dba75dba6800
+		summarizeBy: sum
+		sourceColumn: gir_04
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gir_05
+		dataType: double
+		lineageTag: e0748708-bd90-46d2-b3ac-c76321852bc3
+		summarizeBy: sum
+		sourceColumn: gir_05
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column gir_06
+		dataType: int64
+		formatString: 0
+		lineageTag: 059686d0-1f74-4c84-a247-e7af6e633e3c
+		summarizeBy: sum
+		sourceColumn: gir_06
+
+		annotation SummarizationSetBy = Automatic
+
+	column gir_07
+		dataType: int64
+		formatString: 0
+		lineageTag: 675bf41a-d18b-44b4-a308-b75f7e83f109
+		summarizeBy: sum
+		sourceColumn: gir_07
+
+		annotation SummarizationSetBy = Automatic
+
+	column gir_08
+		dataType: int64
+		formatString: 0
+		lineageTag: 2ee8a6a8-b6f1-480a-b5f7-eff6da6ac383
+		summarizeBy: sum
+		sourceColumn: gir_08
+
+		annotation SummarizationSetBy = Automatic
+
+	column gir_09
+		dataType: int64
+		formatString: 0
+		lineageTag: 98e4a2f3-7932-4441-bc2e-c80d66430e77
+		summarizeBy: sum
+		sourceColumn: gir_09
+
+		annotation SummarizationSetBy = Automatic
+
+	column gir_10
+		dataType: int64
+		formatString: 0
+		lineageTag: 92957c3b-351a-44bc-a217-a3777d4441da
+		summarizeBy: sum
+		sourceColumn: gir_10
+
+		annotation SummarizationSetBy = Automatic
+
+	column gir_11
+		dataType: int64
+		formatString: 0
+		lineageTag: 5bcf3580-ae26-4699-9fb9-71f8b6ab0b20
+		summarizeBy: sum
+		sourceColumn: gir_11
+
+		annotation SummarizationSetBy = Automatic
+
+	column gir_12
+		dataType: int64
+		formatString: 0
+		lineageTag: ddae961f-be48-48f5-a5f4-b480b1ae872d
+		summarizeBy: sum
+		sourceColumn: gir_12
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_generado
+		dataType: double
+		lineageTag: edfc38d7-a304-44fb-a86c-b26d048340bf
+		summarizeBy: sum
+		sourceColumn: total_generado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column saldo_devengado4
+		dataType: double
+		lineageTag: f0f471cb-f8b1-452d-969c-e04060775c83
+		summarizeBy: sum
+		sourceColumn: saldo_devengado4
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column porcentaje_girado
+		dataType: double
+		lineageTag: d15f0343-c74a-460a-abce-07ffb6f876ae
+		summarizeBy: sum
+		sourceColumn: porcentaje_girado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column FFTO_CORTO =
+			
+			SWITCH(TRUE(),
+			Modulo_Presupuestal[Fuente de Financiamiento]="RECURSOS ORDINARIOS","R.O",
+			Modulo_Presupuestal[Fuente de Financiamiento]="RECURSOS DETERMINADOS","R.D",
+			
+			"Otros")
+		lineageTag: f4595aae-fb1e-4130-8a55-586ee03d27fe
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Modulo_Presupuestal-a364e012-9bf8-4824-93c6-121c4c6973f4 = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Modulo_Presupuestal_Sheet = Origen{[Item="Modulo_Presupuestal",Kind="Sheet"]}[Data],
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Modulo_Presupuestal_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"Clasificador_SecFunpunto", type text}, {"Clasificador_SecFun", type text}, {"clasificador", type text}, {"ano_eje", Int64.Type}, {"sec_ejec", Int64.Type}, {"pliego", Int64.Type}, {"ejecutora", Int64.Type}, {"sec_func", Int64.Type}, {"programa", Int64.Type}, {"prod_pry", Int64.Type}, {"act_ai_obra", Int64.Type}, {"funcion", Int64.Type}, {"division_func", Int64.Type}, {"grupo_func", Int64.Type}, {"meta", Int64.Type}, {"finalidad", Int64.Type}, {"unidad_medida", Int64.Type}, {"cantidad", type number}, {"Depa", Int64.Type}, {"provincia", Int64.Type}, {"distrito", Int64.Type}, {"origen", Int64.Type}, {"fuente_financ_agregada", Int64.Type}, {"fuente_financ", Int64.Type}, {"tipo_recurso", Int64.Type}, {"categ_gasto", Int64.Type}, {"tipo_transaccion", Int64.Type}, {"generica", Int64.Type}, {"subgenerica", Int64.Type}, {"subgenerica_det", Int64.Type}, {"especifica", Int64.Type}, {"especifica_det", Int64.Type}, {"presupuesto", Int64.Type}, {"modificacion", Int64.Type}, {"pim", Int64.Type}, {"cert_01", type number}, {"cert_02", type number}, {"cert_03", type number}, {"cert_04", type number}, {"cert_05", type number}, {"cert_06", Int64.Type}, {"cert_07", Int64.Type}, {"cert_08", Int64.Type}, {"cert_09", Int64.Type}, {"cert_10", Int64.Type}, {"cert_11", Int64.Type}, {"cert_12", Int64.Type}, {"total_certificado", type number}, {"saldo_certificado", type number}, {"porcentaje_certificado", type number}, {"ca_01", type number}, {"ca_02", type number}, {"ca_03", type number}, {"ca_04", type number}, {"ca_05", type number}, {"ca_06", Int64.Type}, {"ca_07", Int64.Type}, {"ca_08", Int64.Type}, {"ca_09", Int64.Type}, {"ca_10", Int64.Type}, {"ca_11", Int64.Type}, {"ca_12", Int64.Type}, {"total_compromiso_anual", type number}, {"saldo_compromiso_anual", type number}, {"porcentaje_compromiso_anual", type number}, {"cm_01", type number}, {"cm_02", type number}, {"cm_03", type number}, {"cm_04", type number}, {"cm_05", type number}, {"cm_06", Int64.Type}, {"cm_07", Int64.Type}, {"cm_08", Int64.Type}, {"cm_09", Int64.Type}, {"cm_10", Int64.Type}, {"cm_11", Int64.Type}, {"cm_12", Int64.Type}, {"total_compromiso_mensual", type number}, {"saldo_compromiso_mensual", type number}, {"porcentaje_compromiso_mensual", type number}, {"dev_01", type number}, {"dev_02", type number}, {"dev_03", type number}, {"dev_04", type number}, {"dev_05", type number}, {"dev_06", Int64.Type}, {"dev_07", Int64.Type}, {"dev_08", Int64.Type}, {"dev_09", Int64.Type}, {"dev_10", Int64.Type}, {"dev_11", Int64.Type}, {"dev_12", Int64.Type}, {"total_devengado", type number}, {"saldo_devengado", type number}, {"porcentaje_devengado", type number}, {"PIM-CERT", type number}, {"CERT-COMP", type number}, {"PIM-DEV", type number}, {"Estado", type text}, {"Nombre del Clasificador", type text}, {"Categoria de Gasto", type text}, {"Instancia_Responsable", type text}, {"Departamento", type text}, {"Provincia2", type text}, {"Distrito3", type text}, {"Nombre_Generica", type text}, {"Nombre_Subgenerica", type text}, {"Fuente de Financiamiento", type text}, {"Por clasificador según la inversión", type any}, {"dev_01_acum", type number}, {"dev_02_acum", type number}, {"dev_03_acum", type number}, {"dev_04_acum", type number}, {"dev_05_acum", type number}, {"dev_06_acum", type number}, {"dev_07_acum", type number}, {"dev_08_acum", type number}, {"dev_09_acum", type number}, {"dev_10_acum", type number}, {"dev_11_acum", type number}, {"dev_12_acum", type number}, {"cert_01_acum", type number}, {"cert_02_acum", type number}, {"cert_03_acum", type number}, {"cert_04_acum", type number}, {"cert_05_acum", type number}, {"cert_06_acum", type number}, {"cert_07_acum", type number}, {"cert_08_acum", type number}, {"cert_09_acum", type number}, {"cert_10_acum", type number}, {"cert_11_acum", type number}, {"cert_12_acum", type number}, {"gir_01", type number}, {"gir_02", type number}, {"gir_03", type number}, {"gir_04", type number}, {"gir_05", type number}, {"gir_06", Int64.Type}, {"gir_07", Int64.Type}, {"gir_08", Int64.Type}, {"gir_09", Int64.Type}, {"gir_10", Int64.Type}, {"gir_11", Int64.Type}, {"gir_12", Int64.Type}, {"total_generado", type number}, {"saldo_devengado4", type number}, {"porcentaje_girado", type number}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

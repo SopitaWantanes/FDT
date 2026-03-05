@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "a007f80df15f1d87d958",
+  "position": {
+    "x": 926.5093306895518,
+    "y": 152.39463601532566,
+    "z": 6000,
+    "height": 51.388888888888886,
+    "width": 891.331417624521,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Avance de las Fases Presupuestales por Departamento, CUI y Mes",
+                    "textStyle": {
+                      "fontFamily": "Arial Black",
+                      "fontSize": "16pt",
+                      "color": "#285d25"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "center"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

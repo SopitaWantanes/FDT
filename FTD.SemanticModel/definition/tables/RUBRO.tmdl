@@ -1,0 +1,48 @@
+table RUBRO
+	lineageTag: 902f1ca6-ad9a-4131-afc2-848ee6589fb3
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: b45afa5c-c4d1-4835-a976-4447b6b36447
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPONENTE
+		dataType: string
+		lineageTag: c8036827-5ac4-45e4-b71c-eabe875ad3a9
+		summarizeBy: none
+		sourceColumn: COMPONENTE
+
+		annotation SummarizationSetBy = Automatic
+
+	column RUBRO_OGP
+		dataType: string
+		lineageTag: 5fa45db6-6294-407c-87e3-90c0a4bd0db2
+		summarizeBy: none
+		sourceColumn: RUBRO_OGP
+
+		annotation SummarizationSetBy = Automatic
+
+	column RUBRO_CORTO
+		dataType: string
+		lineageTag: 90888cf7-3372-4db3-b7f1-3f734287e7a6
+		summarizeBy: none
+		sourceColumn: RUBRO_CORTO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition RUBRO-5b5c974d-6578-4dbd-9200-0c526f279738 = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    RUBRO_Table = Origen{[Item="RUBRO",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(RUBRO_Table,{{"ID", Int64.Type}, {"COMPONENTE", type text}, {"RUBRO_OGP", type text}, {"RUBRO_CORTO", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

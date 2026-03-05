@@ -1,0 +1,101 @@
+table HISTORICO_ANUAL
+	lineageTag: 99566541-cbae-469d-a8cf-782bf32ed009
+
+	column CUI
+		dataType: int64
+		formatString: 0
+		lineageTag: 5cef9deb-7e96-402f-b396-0e5271017135
+		summarizeBy: sum
+		sourceColumn: CUI
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'NOMBRE DE PROYECTO_COMPLETO'
+		dataType: string
+		lineageTag: 2f94535d-9742-4690-9cd4-aec60a261bb8
+		summarizeBy: none
+		sourceColumn: NOMBRE DE PROYECTO_COMPLETO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'SOLO NOMBRE '
+		dataType: string
+		lineageTag: 02f8b91e-d1be-4bb7-a06d-b446c59eda0e
+		summarizeBy: none
+		sourceColumn: "SOLO NOMBRE "
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO
+		dataType: string
+		lineageTag: 22438388-4ab6-4471-b49a-3b8f207b5ecd
+		summarizeBy: none
+		sourceColumn: ESTADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'FUENTE DE FINANCIAMIENTO'
+		dataType: string
+		lineageTag: d466df2d-f7fc-4067-9168-bc6e8ffa25e9
+		summarizeBy: none
+		sourceColumn: FUENTE DE FINANCIAMIENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEPARTAMENTO
+		dataType: string
+		lineageTag: 334b1945-1393-4244-a0ac-33019b303277
+		summarizeBy: none
+		sourceColumn: DEPARTAMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column AÑO
+		dataType: int64
+		formatString: 0
+		lineageTag: a8964cd7-7918-4d2c-b6a0-c36b62c873fd
+		summarizeBy: none
+		sourceColumn: AÑO
+
+		annotation SummarizationSetBy = Automatic
+
+	column AÑO_ORDEN
+		dataType: int64
+		formatString: 0
+		lineageTag: ccedb555-eb37-41f4-b113-b3e5ec1d3b90
+		summarizeBy: sum
+		sourceColumn: AÑO_ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column FASE_PRESUPUESTAL
+		dataType: string
+		lineageTag: 780a7684-7a5b-4e63-9a0e-722304c093af
+		summarizeBy: none
+		sourceColumn: FASE_PRESUPUESTAL
+
+		annotation SummarizationSetBy = Automatic
+
+	column MONTO_HISTORICO_ANUAL_M
+		dataType: int64
+		formatString: 0
+		lineageTag: aac6cb3e-954f-4716-bcf1-6c70ea38d7e9
+		summarizeBy: sum
+		sourceColumn: MONTO_HISTORICO_ANUAL_M
+
+		annotation SummarizationSetBy = Automatic
+
+	partition HISTORICO_ANUAL-44d867d7-c208-48d5-b666-4274276749bd = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    HISTORICO_ANUAL_Table = Origen{[Item="HISTORICO_ANUAL",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(HISTORICO_ANUAL_Table,{{"CUI", Int64.Type}, {"NOMBRE DE PROYECTO_COMPLETO", type text}, {"SOLO NOMBRE ", type text}, {"ESTADO", type text}, {"FUENTE DE FINANCIAMIENTO", type text}, {"DEPARTAMENTO", type text}, {"AÑO", Int64.Type}, {"AÑO_ORDEN", Int64.Type}, {"PIA", Int64.Type}, {"PIM", Int64.Type}, {"CERTIFICADO", Int64.Type}, {"COMP ANUAL", Int64.Type}, {"COMP MENSUAL", Int64.Type}, {"DEVENGADO", Int64.Type}, {"GIRADO", Int64.Type}}),
+				    #"Columna de anulación de dinamización" = Table.UnpivotOtherColumns(#"Tipo cambiado", {"CUI", "NOMBRE DE PROYECTO_COMPLETO", "SOLO NOMBRE ", "ESTADO", "FUENTE DE FINANCIAMIENTO", "DEPARTAMENTO", "AÑO", "AÑO_ORDEN"}, "Atributo", "Valor"),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Columna de anulación de dinamización",{{"Atributo", "FASE_PRESUPUESTAL"}, {"Valor", "MONTO_HISTORICO_ANUAL_M"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_ResultType = Table
+

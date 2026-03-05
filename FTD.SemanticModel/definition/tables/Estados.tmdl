@@ -1,0 +1,40 @@
+table Estados
+	lineageTag: 2f57256c-0418-47d6-a081-2bc71c41b789
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: d23a87b3-e62f-475c-bac1-dab8d66e9daf
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_LARGO
+		dataType: string
+		lineageTag: 0fe87a67-183f-411a-87d0-ad894b9a0db3
+		summarizeBy: none
+		sourceColumn: ESTADO_LARGO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_CORTO
+		dataType: string
+		lineageTag: 436c8e02-fb43-41aa-a420-4eaa447ca0ac
+		summarizeBy: none
+		sourceColumn: ESTADO_CORTO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Estados-c0844c22-b306-47e8-93c0-fef5a1a6045e = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Estados_Table = Origen{[Item="Estados",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Estados_Table,{{"ID", Int64.Type}, {"ESTADO_LARGO", type text}, {"ESTADO_CORTO", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

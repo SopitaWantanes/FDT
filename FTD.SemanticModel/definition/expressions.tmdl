@@ -1,0 +1,52 @@
+expression Binario_to_Image =
+		let
+		    BinaryToPbiImage = (BinaryContent as binary) as text=>
+		let
+		    Base64 = "data:image/jpeg;base64, " & Binary.ToText(BinaryContent, BinaryEncoding.Base64)
+		in
+		    Base64
+		in
+		    BinaryToPbiImage
+	lineageTag: 5b03b898-b197-4a91-9820-9baf42171e69
+
+	annotation PBI_NavigationStepName = Navegación
+
+expression Binario_to_Escudo =
+		let
+		    BinaryToPbiImage = (BinaryContent as binary) as text=>
+		let
+		    Base64 = "data:image/jpeg;base64, " & Binary.ToText(BinaryContent, BinaryEncoding.Base64)
+		in
+		    Base64
+		in
+		    BinaryToPbiImage
+	lineageTag: 81ba84fb-41e4-4f4c-baf0-ecddfcca654b
+
+	annotation PBI_NavigationStepName = Navegación
+
+expression Binario_Rubro =
+		let
+		    BinaryToPbiImage = (BinaryContent as binary) as text=>
+		let
+		    Base64 = "data:image/jpeg;base64, " & Binary.ToText(BinaryContent, BinaryEncoding.Base64)
+		in
+		    Base64
+		in
+		    BinaryToPbiImage
+	lineageTag: 4e6d3ee6-e100-461a-8fbf-06cf17599d9c
+
+	annotation PBI_NavigationStepName = Navegación
+
+expression Imagen_to_EstadoHistorico =
+		let
+		    BinaryToPbiImage = (BinaryContent as binary) as text=>
+		let
+		    Base64 = "data:image/jpeg;base64, " & Binary.ToText(BinaryContent, BinaryEncoding.Base64)
+		in
+		    Base64
+		in
+		    BinaryToPbiImage
+	lineageTag: b803251b-9cb1-4d1c-aef5-0dc9780b2ea5
+
+	annotation PBI_NavigationStepName = Navegación
+

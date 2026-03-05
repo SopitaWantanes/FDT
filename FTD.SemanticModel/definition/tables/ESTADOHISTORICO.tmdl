@@ -1,0 +1,38 @@
+table ESTADOHISTORICO
+	lineageTag: f7c84765-c37d-44f9-9ecc-92c5cd5f01b8
+
+	column ID
+		dataType: string
+		lineageTag: 066ed32d-74ac-4ec7-9295-7776e08d6e04
+		summarizeBy: none
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_LARGO_HISTORICO
+		dataType: string
+		lineageTag: b702b2ee-f816-4287-ae1e-85e6ee34eb15
+		summarizeBy: none
+		sourceColumn: ESTADO_LARGO_HISTORICO
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO_CORTO_HISTORICO
+		dataType: string
+		lineageTag: 2026f1f6-7f0a-49c4-8488-9fc08945083b
+		summarizeBy: none
+		sourceColumn: ESTADO_CORTO_HISTORICO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ESTADOHISTORICO-5e7abc1b-99e1-4d5f-8b39-d92d3cb92c4a = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    ESTADOHISTORICO_Table = Origen{[Item="ESTADOHISTORICO",Kind="Table"]}[Data]
+				in
+				    ESTADOHISTORICO_Table
+
+	annotation PBI_ResultType = Exception
+

@@ -1,0 +1,456 @@
+table Glosa
+	lineageTag: 56e769e8-6237-4ad3-bd73-de3459cf937c
+
+	column contenar_PCA
+		dataType: string
+		lineageTag: 7dd5c307-36f7-49cf-a4f5-0580890b98f6
+		summarizeBy: none
+		sourceColumn: contenar_PCA
+
+		annotation SummarizationSetBy = Automatic
+
+	column Certificado
+		dataType: int64
+		formatString: 0
+		lineageTag: ab5874af-bd3b-4dcf-afdc-55556c1ff003
+		summarizeBy: sum
+		sourceColumn: Certificado
+
+		annotation SummarizationSetBy = Automatic
+
+	column sec_func
+		dataType: int64
+		formatString: 0
+		lineageTag: 5e34c8d3-a22d-49ed-90c3-a8068a93c1dd
+		summarizeBy: sum
+		sourceColumn: sec_func
+
+		annotation SummarizationSetBy = Automatic
+
+	column rubro
+		dataType: int64
+		formatString: 0
+		lineageTag: 4c44727a-3f4a-470b-a8a1-d0ca8c09871b
+		summarizeBy: sum
+		sourceColumn: rubro
+
+		annotation SummarizationSetBy = Automatic
+
+	column clasificador
+		dataType: string
+		lineageTag: f1e870e5-9c42-4b41-b10a-917edeb6c73d
+		summarizeBy: none
+		sourceColumn: clasificador
+
+		annotation SummarizationSetBy = Automatic
+
+	column Certificación
+		dataType: double
+		lineageTag: bf7a9c08-782d-4367-9144-2afc632658ac
+		summarizeBy: sum
+		sourceColumn: Certificación
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Compromiso Anual'
+		dataType: double
+		lineageTag: 4f67273e-cc13-4b17-8c3b-29542e798ebe
+		summarizeBy: sum
+		sourceColumn: Compromiso Anual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Compromiso Mensual'
+		dataType: double
+		lineageTag: 9e1dedfa-e3d0-4c1a-aa2a-3dd6ed7e5b1c
+		summarizeBy: sum
+		sourceColumn: Compromiso Mensual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Devengado
+		dataType: double
+		lineageTag: 87196129-8e5f-4d46-8bdb-db71c1cd7b4d
+		summarizeBy: sum
+		sourceColumn: Devengado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Girado
+		dataType: double
+		lineageTag: e560b213-5e23-47ac-b158-daefc7f57a1c
+		summarizeBy: sum
+		sourceColumn: Girado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column PIM
+		dataType: double
+		lineageTag: 5564bc1d-4b7d-4f08-a928-66513cda393a
+		summarizeBy: sum
+		sourceColumn: PIM
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'x Certificar'
+		dataType: double
+		lineageTag: 690b02eb-fca8-4418-8d6d-9da3141a1fbe
+		summarizeBy: sum
+		sourceColumn: x Certificar
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column programa
+		dataType: int64
+		formatString: 0
+		lineageTag: 818b1b06-f87f-4506-b5c8-2bea45a5ff37
+		summarizeBy: sum
+		sourceColumn: programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column act_ai_obra
+		dataType: int64
+		formatString: 0
+		lineageTag: 98431711-ede7-41ee-a4d7-ad30bfd2b009
+		summarizeBy: sum
+		sourceColumn: act_ai_obra
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Suma de prod_pry'
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ecff182-a826-4581-b76a-e03b9cc20cf0
+		summarizeBy: sum
+		sourceColumn: Suma de prod_pry
+
+		annotation SummarizationSetBy = Automatic
+
+	column Glosa
+		dataType: string
+		lineageTag: 665a660e-2921-424e-abf7-8aab62f1c767
+		summarizeBy: none
+		sourceColumn: Glosa
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fecha_certificación
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 9fe1d96f-351b-45d7-8761-3df803349c3a
+		summarizeBy: none
+		sourceColumn: Fecha_certificación
+
+		variation Variación
+			isDefault
+			relationship: 8d0dd6ea-1eb7-43e3-a228-d85817dfc53c
+			defaultHierarchy: LocalDateTable_395eba12-9af2-4824-849d-c3cb902ff509.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Mes_Certificación
+		dataType: string
+		lineageTag: ef8715e9-ae8d-4145-9df2-d69567783ad2
+		summarizeBy: none
+		sourceColumn: Mes_Certificación
+
+		annotation SummarizationSetBy = Automatic
+
+	column Expediente_SIAF
+		dataType: int64
+		formatString: 0
+		lineageTag: bf947b50-4db7-411f-aa08-6791ceff64cc
+		summarizeBy: sum
+		sourceColumn: Expediente_SIAF
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CERT - COMP ANUAL'
+		dataType: double
+		lineageTag: 8efadaa4-0a6b-4835-9fa1-22deb37a2fa0
+		summarizeBy: sum
+		sourceColumn: CERT - COMP ANUAL
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'COMP ANUAL - COMP MEN'
+		dataType: double
+		lineageTag: 81e69b20-aade-4f41-bc87-b0c51ee621ba
+		summarizeBy: sum
+		sourceColumn: COMP ANUAL - COMP MEN
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'CERT_MEN - DEV'
+		dataType: double
+		lineageTag: 1bd9aa25-5d07-444e-b897-f0a0356c245a
+		summarizeBy: sum
+		sourceColumn: CERT_MEN - DEV
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'DEV - GIRA'
+		dataType: double
+		lineageTag: 5b2c6903-9832-4b79-bcb6-a8125bf991a7
+		summarizeBy: sum
+		sourceColumn: DEV - GIRA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Glosa_Clasificador
+		dataType: string
+		lineageTag: 5de27a84-35fe-4291-a93f-8bc2782e8679
+		summarizeBy: none
+		sourceColumn: Glosa_Clasificador
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RUC del Proveedor'
+		dataType: int64
+		formatString: 0
+		lineageTag: f7b1b5d3-70a6-4138-b0c1-5d31917026a6
+		summarizeBy: sum
+		sourceColumn: RUC del Proveedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Nombre del Proveedor'
+		dataType: string
+		lineageTag: 2bb4c53c-098d-43d3-94d4-c7bb5f397372
+		summarizeBy: none
+		sourceColumn: Nombre del Proveedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Departamento
+		dataType: string
+		lineageTag: 60b2de44-9646-4726-975d-b866f42d9630
+		summarizeBy: none
+		sourceColumn: Departamento
+
+		annotation SummarizationSetBy = Automatic
+
+	column Estado
+		dataType: string
+		lineageTag: 97087f92-8fb1-493e-92ef-be838ae566c2
+		summarizeBy: none
+		sourceColumn: Estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column '# ORDEN'
+		dataType: string
+		lineageTag: 6bf61bd3-f16d-4196-a9f5-035b04ed54b9
+		summarizeBy: none
+		sourceColumn: # ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'TIPO DE ORDEN'
+		dataType: string
+		lineageTag: 7f7faf8c-e021-4f1e-a86a-7dd5c0194256
+		summarizeBy: none
+		sourceColumn: TIPO DE ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ESTADO DE LA ORDEN'
+		dataType: string
+		lineageTag: 0b07cfb9-db9b-4fa1-b58d-5c95ba6d0019
+		summarizeBy: none
+		sourceColumn: ESTADO DE LA ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GLOSA SIGA'
+		dataType: string
+		lineageTag: 90f83247-a52a-4c35-a530-8d0638ef25b0
+		summarizeBy: none
+		sourceColumn: GLOSA SIGA
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CENTRO DE COSTO'
+		dataType: string
+		lineageTag: 55fb44e3-1b89-4206-babf-6d4af7fa1426
+		summarizeBy: none
+		sourceColumn: CENTRO DE COSTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RUC SIGA'
+		dataType: string
+		lineageTag: c1646ed9-c950-4cd7-bb1b-cfa0542b5d7c
+		summarizeBy: none
+		sourceColumn: RUC SIGA
+
+		annotation SummarizationSetBy = Automatic
+
+	column AÑO_EJE_SIAF
+		dataType: int64
+		formatString: 0
+		lineageTag: e7670b7a-b527-418a-aeab-5010a0ee9742
+		summarizeBy: sum
+		sourceColumn: AÑO_EJE_SIAF
+
+		annotation SummarizationSetBy = Automatic
+
+	column EXTAE_OGP
+		dataType: string
+		lineageTag: d823956c-16db-4592-9053-fc76fe81fe40
+		summarizeBy: none
+		sourceColumn: EXTAE_OGP
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RUBRO_OGP_GLOSA NOTA'
+		dataType: string
+		lineageTag: dd838f10-06e5-476d-b8ae-5b6751ff9e16
+		summarizeBy: none
+		sourceColumn: RUBRO_OGP_GLOSA NOTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'TIPO DE OPERACION'
+		dataType: string
+		lineageTag: 509f36c1-64d6-4bb4-82f8-7609d5ac23dc
+		summarizeBy: none
+		sourceColumn: TIPO DE OPERACION
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'RUBRO_OGP_GLOSA SIGA'
+		dataType: string
+		lineageTag: 52489cbd-a94a-4b39-816b-f4b5f5151d5e
+		summarizeBy: none
+		sourceColumn: RUBRO_OGP_GLOSA SIGA
+
+		annotation SummarizationSetBy = Automatic
+
+	column CUI_CERTIFICADO
+		dataType: int64
+		formatString: 0
+		lineageTag: 4956a5ca-36cb-4c6e-8c44-5e0a4fa57928
+		summarizeBy: sum
+		sourceColumn: CUI_CERTIFICADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'GLOSA COMBINADA'
+		dataType: string
+		lineageTag: 96146f24-a5e8-4941-8126-8d87fcb4be9b
+		summarizeBy: none
+		sourceColumn: GLOSA COMBINADA
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Fecha de aprobación del Devengado (FORMATO A)'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 70d29b21-3067-4276-b061-a1b931280579
+		summarizeBy: none
+		sourceColumn: Fecha de aprobación del Devengado (FORMATO A)
+
+		variation Variación
+			isDefault
+			relationship: 3b58c5b3-a4ca-4ff6-a8ae-64e016931400
+			defaultHierarchy: LocalDateTable_5fbdb679-6346-4405-b0bf-7aef1e7c1c20.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column '# de Orden de Mes de Certificación'
+		dataType: int64
+		formatString: 0
+		lineageTag: e9acb3b2-23e5-476d-9180-b56d49cdbbcf
+		summarizeBy: sum
+		sourceColumn: # de Orden de Mes de Certificación
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'COMPONENTE _ GLOSA NOTA'
+		dataType: string
+		lineageTag: 8c26f48a-1d3d-425e-ae60-bb2ffae4a472
+		summarizeBy: none
+		sourceColumn: COMPONENTE _ GLOSA NOTA
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'COMPONENTE _ GLOSA SIGA'
+		dataType: string
+		lineageTag: 3411c54d-cb03-42b7-94ce-7ee78877dad7
+		summarizeBy: none
+		sourceColumn: COMPONENTE _ GLOSA SIGA
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'COMPONENTE COMBINADO'
+		dataType: string
+		lineageTag: 7125c163-e820-4c67-8cb7-3668a90facdf
+		summarizeBy: none
+		sourceColumn: COMPONENTE COMBINADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPOMENTE_CORTO
+		dataType: string
+		lineageTag: ae6e52ec-ccd6-45dd-942c-89c5a0336269
+		summarizeBy: none
+		sourceColumn: COMPOMENTE_CORTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column TIPO_OPERACION_CORTO
+		dataType: string
+		lineageTag: c09e9bc2-f67e-40e6-bd6e-cc2209f61691
+		summarizeBy: none
+		sourceColumn: TIPO_OPERACION_CORTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column RUBRO_CORTO
+		dataType: string
+		lineageTag: 631c20aa-6686-4c23-9a34-022bfb8772cd
+		summarizeBy: none
+		sourceColumn: RUBRO_CORTO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Glosa-ba8be1ce-0827-4fb7-89ae-e48205630bbf = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Glosa_Table = Origen{[Item="Glosa",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Glosa_Table,{{"contenar_PCA", type text}, {"Certificado", Int64.Type}, {"sec_func", Int64.Type}, {"rubro", Int64.Type}, {"clasificador", type text}, {"Certificación", type number}, {"Compromiso Anual", type number}, {"Compromiso Mensual", type number}, {"Devengado", type number}, {"Girado", type number}, {"PIM", type number}, {"x Certificar", type number}, {"programa", Int64.Type}, {"act_ai_obra", Int64.Type}, {"Suma de prod_pry", Int64.Type}, {"Glosa", type text}, {"Fecha_certificación", type date}, {"Mes_Certificación", type text}, {"Expediente_SIAF", Int64.Type}, {"CERT - COMP ANUAL", type number}, {"COMP ANUAL - COMP MEN", type number}, {"CERT_MEN - DEV", type number}, {"DEV - GIRA", type number}, {"Glosa_Clasificador", type text}, {"RUC del Proveedor", Int64.Type}, {"Nombre del Proveedor", type text}, {"Departamento", type text}, {"Estado", type text}, {"# ORDEN", type any}, {"TIPO DE ORDEN", type text}, {"ESTADO DE LA ORDEN", type text}, {"GLOSA SIGA", type text}, {"CENTRO DE COSTO", type text}, {"RUC SIGA", type any}, {"AÑO_EJE_SIAF", Int64.Type}, {"EXTAE_OGP", type text}, {"RUBRO_OGP_GLOSA NOTA", type text}, {"TIPO DE OPERACION", type text}, {"RUBRO_OGP_GLOSA SIGA", type text}, {"CUI_CERTIFICADO", Int64.Type}, {"GLOSA COMBINADA", type text}, {"Fecha de aprobación del Devengado (FORMATO A)", type date}, {"# de Orden de Mes de Certificación", Int64.Type}, {"COMPONENTE _ GLOSA NOTA", type text}, {"COMPONENTE _ GLOSA SIGA", type text}, {"COMPONENTE COMBINADO", type text}, {"COMPOMENTE_CORTO", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

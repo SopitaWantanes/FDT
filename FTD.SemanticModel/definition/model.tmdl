@@ -1,0 +1,64 @@
+model Model
+	culture: es-PE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-PE
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Modulo_Presupuestal","Metricas","FechayHora","Meses","Certificado","Compromiso_Anual","Programacion","Estados","Binario_to_Image","ICONOS_ESTADOS","Fuente_Financiamiento","Qochas","Inversiones","FASES_PRESUPUESTALES","Glosa","Binario_to_Escudo","DEPARTAMENTO","Compromiso_Mensual","Devengado","Girado","Formato_A","Semanas_Unico","Binario_Rubro","RUBROS_IMAGENES","RUBRO","AÑOS_HISTORICOS","ESTADOHISTORICO","HISTORICO_ANUAL","HISTORICO_PIM","DEPARTAMENTO_HISTORICO","Imagen_to_EstadoHistorico","ESTADO_HISTORICO_IMAGEN"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table DateTableTemplate_3c457e9a-bc26-4617-8925-f8b447082c0c
+ref table Modulo_Presupuestal
+ref table Metricas
+ref table FechayHora
+ref table LocalDateTable_c26abaea-0e5e-47fe-bdf4-90c41a8898c2
+ref table Meses
+ref table Certificado
+ref table Compromiso_Anual
+ref table Programacion
+ref table Estados
+ref table ICONOS_ESTADOS
+ref table LocalDateTable_d492e2e5-1bac-47f3-aea6-b69dc55e5c54
+ref table LocalDateTable_12b6e3a1-1fdb-4bea-8bc4-a0b990da0877
+ref table LocalDateTable_e22984e2-5e66-409b-a713-5787260fc991
+ref table Fuente_Financiamiento
+ref table Qochas
+ref table Inversiones
+ref table FASES_PRESUPUESTALES
+ref table Glosa
+ref table LocalDateTable_395eba12-9af2-4824-849d-c3cb902ff509
+ref table LocalDateTable_5fbdb679-6346-4405-b0bf-7aef1e7c1c20
+ref table TenTop
+ref table DEPARTAMENTO
+ref table LocalDateTable_83db0c19-253d-4eca-818c-21d861c7c27c
+ref table LocalDateTable_37a5a85f-1b9f-4c9d-991e-59179f3bbac2
+ref table LocalDateTable_bc5febf9-a108-4b4e-8bc1-150d389f0171
+ref table Compromiso_Mensual
+ref table Devengado
+ref table Girado
+ref table Formato_A
+ref table LocalDateTable_47c66eaa-520a-4cd3-aa47-7c5a716c3c7c
+ref table LocalDateTable_d69b71d2-16b7-4b08-a968-8add9af2b2e0
+ref table Semanas_Unico
+ref table RUBROS_IMAGENES
+ref table LocalDateTable_314f4b46-a449-4666-862c-02c60b25c8c4
+ref table LocalDateTable_1888656c-1803-4203-bde4-02cb54570b00
+ref table LocalDateTable_bf0322bf-ca79-4e4c-afa8-d719e26adee7
+ref table RUBRO
+ref table AÑOS_HISTORICOS
+ref table ESTADOHISTORICO
+ref table HISTORICO_ANUAL
+ref table HISTORICO_PIM
+ref table DEPARTAMENTO_HISTORICO
+ref table ESTADO_HISTORICO_IMAGEN
+ref table LocalDateTable_858aa928-3327-4bbb-8b72-7428a184f9cf
+ref table LocalDateTable_a2a9e212-5e3d-4e40-b97a-d062a877ad27
+ref table LocalDateTable_673d17b7-7e46-403f-a500-b73b29a31db2
+
+ref cultureInfo es-PE
+

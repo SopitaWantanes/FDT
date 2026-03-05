@@ -1,0 +1,26 @@
+table TenTop
+	lineageTag: 1d9c0118-5973-45f6-877b-21bebec22eb7
+
+	measure 'Valor TenTop' = SELECTEDVALUE('TenTop'[TenTop], 5)
+		formatString: 0
+		lineageTag: cde54c64-3fea-4ccc-a2c1-22b8c634d0dc
+
+	column TenTop
+		formatString: 0
+		lineageTag: d64e70de-0fc3-4afd-8fa5-0f9537bcef5d
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition TenTop-5a4e2960-aa97-47f1-9e0b-272c8e7f5f3d = calculated
+		mode: import
+		source = GENERATESERIES(1, 10, 1)
+
+	annotation PBI_Id = 902a6c1bb75e444aaa9a1bea235774aa
+

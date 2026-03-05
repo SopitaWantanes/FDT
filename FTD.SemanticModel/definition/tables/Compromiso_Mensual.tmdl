@@ -1,0 +1,372 @@
+table Compromiso_Mensual
+	lineageTag: 459059f7-83eb-4a85-8b6d-8cf69538c280
+
+	column SecFun_Clasificadorpunto
+		dataType: string
+		lineageTag: 50364479-84e8-4ad4-9a33-65480beaf1d0
+		summarizeBy: none
+		sourceColumn: SecFun_Clasificadorpunto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Concatenar2
+		dataType: string
+		lineageTag: ed63451c-4ec1-45c7-acb4-66ef4c7a18a3
+		summarizeBy: none
+		sourceColumn: Concatenar2
+
+		annotation SummarizationSetBy = Automatic
+
+	column clasificador
+		dataType: string
+		lineageTag: bf607cfc-c5c4-4e56-9fd9-661a6e53e079
+		summarizeBy: none
+		sourceColumn: clasificador
+
+		annotation SummarizationSetBy = Automatic
+
+	column ano_eje
+		dataType: int64
+		formatString: 0
+		lineageTag: c28ba320-7a7b-404d-8cef-fb62b9d6d736
+		summarizeBy: sum
+		sourceColumn: ano_eje
+
+		annotation SummarizationSetBy = Automatic
+
+	column sec_ejec
+		dataType: int64
+		formatString: 0
+		lineageTag: 9e58783e-b1cd-4543-bf32-d7500480b9e4
+		summarizeBy: sum
+		sourceColumn: sec_ejec
+
+		annotation SummarizationSetBy = Automatic
+
+	column pliego
+		dataType: int64
+		formatString: 0
+		lineageTag: 95af3e84-d322-4c66-851a-f76ad6678e50
+		summarizeBy: sum
+		sourceColumn: pliego
+
+		annotation SummarizationSetBy = Automatic
+
+	column ejecutora
+		dataType: int64
+		formatString: 0
+		lineageTag: 4f2c4b9c-c82c-4d67-8d1a-3d561649eae0
+		summarizeBy: sum
+		sourceColumn: ejecutora
+
+		annotation SummarizationSetBy = Automatic
+
+	column sec_func
+		dataType: int64
+		formatString: 0
+		lineageTag: 6adc3f75-2d1c-42e6-bb5c-e90449ee6631
+		summarizeBy: sum
+		sourceColumn: sec_func
+
+		annotation SummarizationSetBy = Automatic
+
+	column programa
+		dataType: int64
+		formatString: 0
+		lineageTag: 4e383f67-9628-439b-ba58-f71ea92b95fe
+		summarizeBy: sum
+		sourceColumn: programa
+
+		annotation SummarizationSetBy = Automatic
+
+	column prod_pry
+		dataType: int64
+		formatString: 0
+		lineageTag: 5b43efc4-1132-4d6e-880c-cfbccf7650ee
+		summarizeBy: none
+		sourceColumn: prod_pry
+
+		annotation SummarizationSetBy = Automatic
+
+	column act_ai_obra
+		dataType: int64
+		formatString: 0
+		lineageTag: 79f86c81-54d6-4806-b093-c0840c158803
+		summarizeBy: sum
+		sourceColumn: act_ai_obra
+
+		annotation SummarizationSetBy = Automatic
+
+	column funcion
+		dataType: int64
+		formatString: 0
+		lineageTag: dbe20e40-9a1e-4a57-9ee0-d677c943a71e
+		summarizeBy: sum
+		sourceColumn: funcion
+
+		annotation SummarizationSetBy = Automatic
+
+	column division_func
+		dataType: int64
+		formatString: 0
+		lineageTag: e0d19e9a-dcc5-40b9-bbe6-baaa87aa0366
+		summarizeBy: sum
+		sourceColumn: division_func
+
+		annotation SummarizationSetBy = Automatic
+
+	column grupo_func
+		dataType: int64
+		formatString: 0
+		lineageTag: 224bb4c7-c5a7-408e-86e0-bbd74c94492c
+		summarizeBy: sum
+		sourceColumn: grupo_func
+
+		annotation SummarizationSetBy = Automatic
+
+	column meta
+		dataType: int64
+		formatString: 0
+		lineageTag: 7afdede6-c49f-4dd7-bcdf-0d279d093e3e
+		summarizeBy: sum
+		sourceColumn: meta
+
+		annotation SummarizationSetBy = Automatic
+
+	column finalidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 7f5b7523-d01b-4c49-b29a-274a5a2703a9
+		summarizeBy: sum
+		sourceColumn: finalidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidad_medida
+		dataType: int64
+		formatString: 0
+		lineageTag: 76a8da2e-6db8-4600-9717-658f032eeefd
+		summarizeBy: sum
+		sourceColumn: unidad_medida
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad
+		dataType: double
+		lineageTag: d3ea3e89-29f4-42c9-8b01-cd55262168a7
+		summarizeBy: sum
+		sourceColumn: cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column departamento
+		dataType: int64
+		formatString: 0
+		lineageTag: 543ab371-d005-4853-832f-d2c1eed3a39f
+		summarizeBy: sum
+		sourceColumn: departamento
+
+		annotation SummarizationSetBy = Automatic
+
+	column provincia
+		dataType: int64
+		formatString: 0
+		lineageTag: ebf47da9-b1fe-4aca-98eb-b0b4c0301aee
+		summarizeBy: sum
+		sourceColumn: provincia
+
+		annotation SummarizationSetBy = Automatic
+
+	column distrito
+		dataType: int64
+		formatString: 0
+		lineageTag: a37e39c3-34e0-4f79-a398-6b6215329e18
+		summarizeBy: sum
+		sourceColumn: distrito
+
+		annotation SummarizationSetBy = Automatic
+
+	column origen
+		dataType: int64
+		formatString: 0
+		lineageTag: 841bc139-5b57-4a48-9cd0-a317cf539d88
+		summarizeBy: sum
+		sourceColumn: origen
+
+		annotation SummarizationSetBy = Automatic
+
+	column fuente_financ_agregada
+		dataType: int64
+		formatString: 0
+		lineageTag: f8bdde75-fc39-4ddc-952e-e07b77d162f7
+		summarizeBy: sum
+		sourceColumn: fuente_financ_agregada
+
+		annotation SummarizationSetBy = Automatic
+
+	column fuente_financ
+		dataType: int64
+		formatString: 0
+		lineageTag: 700e4121-a851-4b02-a28c-d1b51bd60da5
+		summarizeBy: sum
+		sourceColumn: fuente_financ
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_recurso
+		dataType: int64
+		formatString: 0
+		lineageTag: 7101f262-eb1e-45c5-b56e-d8f7282aabcc
+		summarizeBy: sum
+		sourceColumn: tipo_recurso
+
+		annotation SummarizationSetBy = Automatic
+
+	column categ_gasto
+		dataType: int64
+		formatString: 0
+		lineageTag: 03657c3a-7202-4a0f-9618-6f13775bbd8c
+		summarizeBy: sum
+		sourceColumn: categ_gasto
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_transaccion
+		dataType: int64
+		formatString: 0
+		lineageTag: c488bbc0-d796-422a-add6-1d2d978f03ce
+		summarizeBy: sum
+		sourceColumn: tipo_transaccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column generica
+		dataType: int64
+		formatString: 0
+		lineageTag: 6aa59a6f-f16b-480d-90bd-3295bfcde731
+		summarizeBy: sum
+		sourceColumn: generica
+
+		annotation SummarizationSetBy = Automatic
+
+	column subgenerica
+		dataType: int64
+		formatString: 0
+		lineageTag: 7699c0d9-6e97-4778-bdd0-ac3cd2440ffe
+		summarizeBy: sum
+		sourceColumn: subgenerica
+
+		annotation SummarizationSetBy = Automatic
+
+	column subgenerica_det
+		dataType: int64
+		formatString: 0
+		lineageTag: 70fc087d-dd51-470b-92bc-080429bab697
+		summarizeBy: sum
+		sourceColumn: subgenerica_det
+
+		annotation SummarizationSetBy = Automatic
+
+	column especifica
+		dataType: int64
+		formatString: 0
+		lineageTag: 9fa87692-1a36-4227-9c57-222a3e3467dd
+		summarizeBy: sum
+		sourceColumn: especifica
+
+		annotation SummarizationSetBy = Automatic
+
+	column especifica_det
+		dataType: int64
+		formatString: 0
+		lineageTag: 20257bc9-dd9a-42eb-93aa-43503f3a6d96
+		summarizeBy: sum
+		sourceColumn: especifica_det
+
+		annotation SummarizationSetBy = Automatic
+
+	column presupuesto
+		dataType: int64
+		formatString: 0
+		lineageTag: f9624ba7-f0ab-4a0c-bb0d-28ceab7350b8
+		summarizeBy: sum
+		sourceColumn: presupuesto
+
+		annotation SummarizationSetBy = Automatic
+
+	column modificacion
+		dataType: int64
+		formatString: 0
+		lineageTag: d6f4428a-e540-41fe-85f3-047d67371092
+		summarizeBy: sum
+		sourceColumn: modificacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column pim
+		dataType: int64
+		formatString: 0
+		lineageTag: d831fae8-a557-4056-a70d-e47e6ebdb438
+		summarizeBy: sum
+		sourceColumn: pim
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes_Bruto
+		dataType: string
+		lineageTag: 937ee9d9-3579-42b3-a395-6b1fc3001a2d
+		summarizeBy: none
+		sourceColumn: Mes_Bruto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monto_Comp_Mensual_M
+		dataType: double
+		formatString: "S/"\ #,0;-"S/"\ #,0;"S/"\ #,0
+		lineageTag: 476da078-adec-43cf-a439-585821751a03
+		summarizeBy: sum
+		sourceColumn: Monto_Comp_Mensual_M
+
+		changedProperty = FormatString
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-PE"}
+
+	column Mes =
+			
+			SWITCH(TRUE(),
+			Compromiso_Mensual[Mes_Bruto]="m01","Enero",
+			Compromiso_Mensual[Mes_Bruto]="m02","Febrero",
+			Compromiso_Mensual[Mes_Bruto]="m03","Marzo",
+			Compromiso_Mensual[Mes_Bruto]="m04","Abril",
+			Compromiso_Mensual[Mes_Bruto]="m05","Mayo",
+			Compromiso_Mensual[Mes_Bruto]="m06","Junio",
+			Compromiso_Mensual[Mes_Bruto]="m07","Julio",
+			Compromiso_Mensual[Mes_Bruto]="m08","Agosto",
+			Compromiso_Mensual[Mes_Bruto]="m09","Setiembre",
+			Compromiso_Mensual[Mes_Bruto]="m10","Octubre",
+			Compromiso_Mensual[Mes_Bruto]="m11","Noviembre",
+			Compromiso_Mensual[Mes_Bruto]="m12","Diciembre",
+			"Otros")
+		lineageTag: b1f1123f-d10c-403a-97a8-a5fec7f44139
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Compromiso_Mensual-13af4ad0-aba1-4c46-b8b8-3b8529ba9163 = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Compromiso_Mensual_Table = Origen{[Item="Compromiso_Mensual",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Compromiso_Mensual_Table,{{"SecFun_Clasificadorpunto", type text}, {"Concatenar2", type text}, {"clasificador", type text}, {"ano_eje", Int64.Type}, {"sec_ejec", Int64.Type}, {"pliego", Int64.Type}, {"ejecutora", Int64.Type}, {"sec_func", Int64.Type}, {"programa", Int64.Type}, {"prod_pry", Int64.Type}, {"act_ai_obra", Int64.Type}, {"funcion", Int64.Type}, {"division_func", Int64.Type}, {"grupo_func", Int64.Type}, {"meta", Int64.Type}, {"finalidad", Int64.Type}, {"unidad_medida", Int64.Type}, {"cantidad", type number}, {"departamento", Int64.Type}, {"provincia", Int64.Type}, {"distrito", Int64.Type}, {"origen", Int64.Type}, {"fuente_financ_agregada", Int64.Type}, {"fuente_financ", Int64.Type}, {"tipo_recurso", Int64.Type}, {"categ_gasto", Int64.Type}, {"tipo_transaccion", Int64.Type}, {"generica", Int64.Type}, {"subgenerica", Int64.Type}, {"subgenerica_det", Int64.Type}, {"especifica", Int64.Type}, {"especifica_det", Int64.Type}, {"presupuesto", Int64.Type}, {"modificacion", Int64.Type}, {"pim", Int64.Type}, {"m01", type number}, {"m02", type number}, {"m03", type number}, {"m04", type number}, {"m05", type number}, {"m06", Int64.Type}, {"m07", Int64.Type}, {"m08", Int64.Type}, {"m09", Int64.Type}, {"m10", Int64.Type}, {"m11", Int64.Type}, {"m12", Int64.Type}}),
+				    #"Columna de anulación de dinamización" = Table.UnpivotOtherColumns(#"Tipo cambiado", {"SecFun_Clasificadorpunto", "Concatenar2", "clasificador", "ano_eje", "sec_ejec", "pliego", "ejecutora", "sec_func", "programa", "prod_pry", "act_ai_obra", "funcion", "division_func", "grupo_func", "meta", "finalidad", "unidad_medida", "cantidad", "departamento", "provincia", "distrito", "origen", "fuente_financ_agregada", "fuente_financ", "tipo_recurso", "categ_gasto", "tipo_transaccion", "generica", "subgenerica", "subgenerica_det", "especifica", "especifica_det", "presupuesto", "modificacion", "pim"}, "Atributo", "Valor"),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Columna de anulación de dinamización",{{"Atributo", "Mes_Bruto"}, {"Valor", "Monto_Comp_Mensual_M"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_ResultType = Table
+

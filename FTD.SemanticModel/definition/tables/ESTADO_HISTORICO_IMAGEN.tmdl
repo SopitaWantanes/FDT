@@ -1,0 +1,100 @@
+table ESTADO_HISTORICO_IMAGEN
+	lineageTag: af8997a2-6dc4-4d1d-beaa-751d7677c26b
+
+	column 'ESTADO HISTORICO'
+		dataType: string
+		lineageTag: e3b4265e-792d-4f28-a5a3-11e392ee7708
+		summarizeBy: none
+		sourceColumn: ESTADO HISTORICO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Name.2'
+		dataType: string
+		lineageTag: 25218a98-6dba-47dc-99eb-c0113de13211
+		summarizeBy: none
+		sourceColumn: Name.2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Extension
+		dataType: string
+		lineageTag: 92b8cfc4-bcdc-4eb7-934c-85e7e29c6422
+		summarizeBy: none
+		sourceColumn: Extension
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date accessed'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c394b899-1ae3-4c70-a52a-95bf048ce47a
+		summarizeBy: none
+		sourceColumn: Date accessed
+
+		variation Variación
+			isDefault
+			relationship: dd252ad5-edba-44bb-afaf-9b83e1676c96
+			defaultHierarchy: LocalDateTable_858aa928-3327-4bbb-8b72-7428a184f9cf.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date modified'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 75a3737a-13dc-4976-8671-25f858e75883
+		summarizeBy: none
+		sourceColumn: Date modified
+
+		variation Variación
+			isDefault
+			relationship: 231f5bdd-37ba-417b-aa34-6065390ee43b
+			defaultHierarchy: LocalDateTable_a2a9e212-5e3d-4e40-b97a-d062a877ad27.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date created'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 40cfb6b6-0474-48f9-b704-a7eb068e05a9
+		summarizeBy: none
+		sourceColumn: Date created
+
+		variation Variación
+			isDefault
+			relationship: e98c8f62-583b-4de4-ab02-6946c97e7e60
+			defaultHierarchy: LocalDateTable_673d17b7-7e46-403f-a500-b73b29a31db2.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Folder Path'
+		dataType: string
+		lineageTag: 1ed400fa-f3a4-4cc2-865b-b1edd6d4b36a
+		summarizeBy: none
+		sourceColumn: Folder Path
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImagenEstadoHistorico
+		dataType: string
+		lineageTag: 1c79d580-ca7e-49b7-ac0c-ace671b96828
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: ImagenEstadoHistorico
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ESTADO_HISTORICO_IMAGEN-1455e039-2278-4b6c-a066-d3700e2c01bd = m
+		mode: import
+		source =
+				let
+				    Origen = Folder.Files("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\ESTADO_HISTORICO"),
+				    #"Función personalizada invocada" = Table.AddColumn(Origen, "ImagenEstadoHistorico", each Imagen_to_EstadoHistorico([Content])),
+				    #"Dividir columna por delimitador" = Table.SplitColumn(#"Función personalizada invocada", "Name", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Name.1", "Name.2"}),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Dividir columna por delimitador",{{"Name.1", type text}, {"Name.2", type text}}),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Tipo cambiado",{{"Name.1", "ESTADO HISTORICO"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_ResultType = Table
+

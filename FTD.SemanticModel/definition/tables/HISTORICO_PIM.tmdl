@@ -1,0 +1,75 @@
+table HISTORICO_PIM
+	lineageTag: 8135a542-099a-4da0-a943-6fe558ba7eac
+
+	column CUI
+		dataType: int64
+		formatString: 0
+		lineageTag: a8b1c912-1bd4-42e3-a62b-20c409e7384b
+		summarizeBy: sum
+		sourceColumn: CUI
+
+		annotation SummarizationSetBy = Automatic
+
+	column AÑO
+		dataType: int64
+		formatString: 0
+		lineageTag: 49cb2ed9-81ad-4fe9-99a3-8bd872b6ddff
+		summarizeBy: none
+		sourceColumn: AÑO
+
+		annotation SummarizationSetBy = Automatic
+
+	column AÑO_ORDEN
+		dataType: int64
+		formatString: 0
+		lineageTag: e2a8c846-a551-43c7-b554-3f5b433ecdeb
+		summarizeBy: sum
+		sourceColumn: AÑO_ORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column PIM
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f08b5f5-7967-49bf-afb2-3157d83bd106
+		summarizeBy: sum
+		sourceColumn: PIM
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO
+		dataType: string
+		lineageTag: 786aed95-8cde-4a0e-ad7b-7c40d7fdf815
+		summarizeBy: none
+		sourceColumn: ESTADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'FUENTE DE FINANCIAMIENTO'
+		dataType: string
+		lineageTag: 0350d28f-eed6-4637-b458-ca4f5f467591
+		summarizeBy: none
+		sourceColumn: FUENTE DE FINANCIAMIENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEPARTAMENTO
+		dataType: string
+		lineageTag: a5ece223-35af-4cf0-8885-72c4d2b37ae4
+		summarizeBy: none
+		sourceColumn: DEPARTAMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition HISTORICO_PIM-09233926-0623-4929-913b-77f2b22809e9 = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    HISTORICO_PIM_Table = Origen{[Item="HISTORICO_PIM",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(HISTORICO_PIM_Table,{{"CUI", Int64.Type}, {"AÑO", Int64.Type}, {"AÑO_ORDEN", Int64.Type}, {"PIM", Int64.Type}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

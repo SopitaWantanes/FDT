@@ -1,0 +1,32 @@
+table DEPARTAMENTO_HISTORICO
+	lineageTag: 7a5eab73-eeeb-43c1-afec-6b8fabf6e48a
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: ace2304b-61be-4277-b2ba-922c06278831
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column DEPARTAMENTO_HISTORICO
+		dataType: string
+		lineageTag: 976ff01b-5aa1-45ac-9e24-36097e51fd5e
+		summarizeBy: none
+		sourceColumn: DEPARTAMENTO_HISTORICO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DEPARTAMENTO_HISTORICO-4259b8cc-643f-4f56-b66a-4c8ce388822b = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    DEPARTAMENTO_HISTORICO_Table = Origen{[Item="DEPARTAMENTO_HISTORICO",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(DEPARTAMENTO_HISTORICO_Table,{{"ID", Int64.Type}, {"DEPARTAMENTO_HISTORICO", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

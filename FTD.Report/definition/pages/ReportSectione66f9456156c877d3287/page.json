@@ -1,0 +1,303 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "ReportSectione66f9456156c877d3287",
+  "displayName": "PRESUPUESTAL_HISTORICO",
+  "displayOption": "ActualSize",
+  "height": 900,
+  "width": 1300,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter91899b79d677cb24e79d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fuente_Financiamiento"
+              }
+            },
+            "Property": "fuente ffto"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "Fuente_Financiamiento",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "f"
+                              }
+                            },
+                            "Property": "fuente ffto"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "null"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Filterad915304ce7dadc74aa2",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ESTADOHISTORICO"
+              }
+            },
+            "Property": "ESTADO_CORTO_HISTORICO"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "e",
+              "Entity": "ESTADOHISTORICO",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "e"
+                              }
+                            },
+                            "Property": "ESTADO_CORTO_HISTORICO"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "null"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Filter35b651115fce505b1bb7",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "FASES_PRESUPUESTALES"
+              }
+            },
+            "Property": "FASES_PRESUPUESTALES"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "FASES_PRESUPUESTALES",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "f"
+                              }
+                            },
+                            "Property": "FASES_PRESUPUESTALES"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "null"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "width": {
+            "expr": {
+              "Literal": {
+                "Value": "336L"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "6c90b1dbc6aa22775eff",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "ebf050d8a32c9fcdbe49",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "2a8b917aaa731e0cbebc",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "59f1c1999e1cc4ab1bb1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "9a8711d87e9be21f9255",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "85d4d4397c08ed35ae15",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "2e1d52b319713c3283b2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "aeb614d4eac0ebec5f24",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "05e607bdc09633157fa7",
+      "type": "NoFilter"
+    },
+    {
+      "source": "476bbcfbcf5e1fac1e2d",
+      "target": "f2f7ac4600cdf6c0eec6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "1228ced895e3cefa9188",
+      "target": "483e225376eb7c12fdb5",
+      "type": "NoFilter"
+    }
+  ]
+}

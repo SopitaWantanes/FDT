@@ -1,0 +1,114 @@
+table Qochas
+	lineageTag: 926a5687-2922-41e4-b082-f7e4e765e792
+
+	column 'CODIGO INVERSIÓN'
+		dataType: string
+		lineageTag: 65e4f03a-bb7a-42bf-9528-450e478b644e
+		summarizeBy: none
+		sourceColumn: CODIGO INVERSIÓN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'NOMBRE DEL PROYECTO'
+		dataType: string
+		lineageTag: 46713122-3a92-4bb4-a362-e9cc6960ca48
+		summarizeBy: none
+		sourceColumn: NOMBRE DEL PROYECTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'LUGAR DE INTERVENCIÓN'
+		dataType: string
+		lineageTag: 1cfa3e81-2b15-47cb-b51b-dc1937df19eb
+		summarizeBy: none
+		sourceColumn: LUGAR DE INTERVENCIÓN
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CODIGO OBRA'
+		dataType: string
+		lineageTag: 2afa2239-14c3-4b3c-9358-61a60ec253be
+		summarizeBy: none
+		sourceColumn: CODIGO OBRA
+
+		annotation SummarizationSetBy = Automatic
+
+	column REGION
+		dataType: string
+		lineageTag: e99cfd37-4d25-42cf-b6ec-f735cd1aefb4
+		summarizeBy: none
+		sourceColumn: REGION
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROVINCIA
+		dataType: string
+		lineageTag: 2198e945-dd03-4d1f-92de-d5fbd71fe2bc
+		summarizeBy: none
+		sourceColumn: PROVINCIA
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRITO
+		dataType: string
+		lineageTag: 254050c8-d855-4aa7-8246-0c4182074141
+		summarizeBy: none
+		sourceColumn: DISTRITO
+
+		annotation SummarizationSetBy = Automatic
+
+	column LOCALIDAD
+		dataType: string
+		lineageTag: 55933541-395d-4b87-85c4-a7cb43e73e9d
+		summarizeBy: none
+		sourceColumn: LOCALIDAD
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tipo de Intervención'
+		dataType: string
+		lineageTag: 34dbdd23-3f90-4060-8e36-5745e1a91580
+		summarizeBy: none
+		sourceColumn: Tipo de Intervención
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Año de Ejecución'
+		dataType: int64
+		formatString: 0
+		lineageTag: f5406c79-99ba-4ee4-be2f-4835aa6632ee
+		summarizeBy: sum
+		sourceColumn: Año de Ejecución
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Monto de inversión total'
+		dataType: double
+		lineageTag: 2d86b751-7de9-4dfd-a412-269f32213ffe
+		summarizeBy: sum
+		sourceColumn: Monto de inversión total
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Estados
+		dataType: string
+		lineageTag: d3a5b227-17cd-4e28-ab0e-4272ef9ba073
+		summarizeBy: none
+		sourceColumn: Estados
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Qochas-36fbc6d3-ce36-4598-b310-601188bff8ce = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Qochas_Table = Origen{[Item="Qochas",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Qochas_Table,{{"CODIGO INVERSIÓN", type text}, {"NOMBRE DEL PROYECTO", type text}, {"LUGAR DE INTERVENCIÓN", type text}, {"CODIGO OBRA", type text}, {"REGION", type text}, {"PROVINCIA", type text}, {"DISTRITO", type text}, {"LOCALIDAD", type text}, {"Tipo de Intervención", type text}, {"Año de Ejecución", Int64.Type}, {"Monto de inversión total", type number}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

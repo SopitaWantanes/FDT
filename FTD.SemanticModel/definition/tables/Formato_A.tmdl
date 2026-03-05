@@ -1,0 +1,260 @@
+table Formato_A
+	lineageTag: 951ccd86-db0e-4a7b-a735-b6f918627239
+
+	column ano_eje
+		dataType: int64
+		formatString: 0
+		lineageTag: 7f917ef6-9977-4447-af04-ef611e45a5e1
+		summarizeBy: sum
+		sourceColumn: ano_eje
+
+		annotation SummarizationSetBy = Automatic
+
+	column expediente
+		dataType: int64
+		formatString: 0
+		lineageTag: 287e159a-bc52-4892-a840-078795517efa
+		summarizeBy: sum
+		sourceColumn: expediente
+
+		annotation SummarizationSetBy = Automatic
+
+	column fase
+		dataType: string
+		lineageTag: 3d69b956-0163-45cb-a6c7-c4bb515572af
+		summarizeBy: none
+		sourceColumn: fase
+
+		annotation SummarizationSetBy = Automatic
+
+	column fuente_financ
+		dataType: int64
+		formatString: 0
+		lineageTag: eddc67c9-5b56-4dd9-865c-49082d4e6859
+		summarizeBy: none
+		sourceColumn: fuente_financ
+
+		annotation SummarizationSetBy = Automatic
+
+	column ruc
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b1fe98b-9ac3-47f8-8f3a-eca36468fff3
+		summarizeBy: sum
+		sourceColumn: ruc
+
+		annotation SummarizationSetBy = Automatic
+
+	column nombre_proveedor
+		dataType: string
+		lineageTag: 1685b456-d801-4960-9add-0218f8b5095d
+		summarizeBy: none
+		sourceColumn: nombre_proveedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column clasificador
+		dataType: string
+		lineageTag: 789d9125-1f55-498d-a242-f89b4bda693b
+		summarizeBy: none
+		sourceColumn: clasificador
+
+		annotation SummarizationSetBy = Automatic
+
+	column sec_func
+		dataType: int64
+		formatString: 0
+		lineageTag: d259d90c-0994-48d0-b908-01107afc0886
+		summarizeBy: sum
+		sourceColumn: sec_func
+
+		annotation SummarizationSetBy = Automatic
+
+	column prod_pry
+		dataType: int64
+		formatString: 0
+		lineageTag: a64d48ae-d8c7-4837-bb5f-867bd1889989
+		summarizeBy: none
+		sourceColumn: prod_pry
+
+		annotation SummarizationSetBy = Automatic
+
+	column monto
+		dataType: double
+		lineageTag: 4d1b7ff2-acb8-4531-98e4-6b1219543414
+		summarizeBy: sum
+		sourceColumn: monto
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fecha_autorizacion
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 79bb1938-1eec-4b69-87cf-5dd0763e8ecc
+		summarizeBy: none
+		sourceColumn: fecha_autorizacion
+
+		variation Variación
+			isDefault
+			relationship: bb2e5a3c-3482-4c84-af80-8c5d9c6b03fd
+			defaultHierarchy: LocalDateTable_47c66eaa-520a-4cd3-aa47-7c5a716c3c7c.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Estado
+		dataType: string
+		lineageTag: 32e86f22-ccea-4d28-a3a8-686a76b61ca1
+		summarizeBy: none
+		sourceColumn: Estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column AÑO
+		dataType: int64
+		formatString: 0
+		lineageTag: e57dadd1-8434-4bc9-80b7-3b7566b74359
+		summarizeBy: sum
+		sourceColumn: AÑO
+
+		annotation SummarizationSetBy = Automatic
+
+	column MES
+		dataType: string
+		lineageTag: 738a832e-3904-4a58-9ee4-de1fd07c9d3d
+		summarizeBy: none
+		sourceColumn: MES
+
+		annotation SummarizationSetBy = Automatic
+
+	column DIA
+		dataType: string
+		lineageTag: 34b8fcb5-a673-4197-b9fd-2cc9df882b74
+		summarizeBy: none
+		sourceColumn: DIA
+
+		annotation SummarizationSetBy = Automatic
+
+	column MESORDEN
+		dataType: int64
+		formatString: 0
+		lineageTag: bb942701-e5f8-4add-9a28-5cf583dc07b9
+		summarizeBy: sum
+		sourceColumn: MESORDEN
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mes_acortado
+		dataType: string
+		lineageTag: 9133fc70-9523-430a-b118-7f313a8257cd
+		summarizeBy: none
+		sourceColumn: Mes_acortado
+
+		annotation SummarizationSetBy = Automatic
+
+	column generica
+		dataType: double
+		lineageTag: df169c17-1157-4ac9-8984-d1194b51fc52
+		summarizeBy: sum
+		sourceColumn: generica
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'nombre de generica'
+		dataType: string
+		lineageTag: 7b60105e-7d17-4cdc-abc4-ffa3ee14e1f9
+		summarizeBy: none
+		sourceColumn: nombre de generica
+
+		annotation SummarizationSetBy = Automatic
+
+	column subgenerica
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 95177800-793d-415a-bd8c-75db3bfc724f
+		summarizeBy: none
+		sourceColumn: subgenerica
+
+		variation Variación
+			isDefault
+			relationship: 6b936c31-9e4d-458f-ae52-38d8cf84f702
+			defaultHierarchy: LocalDateTable_d69b71d2-16b7-4b08-a968-8add9af2b2e0.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'nombre de subgenerica'
+		dataType: string
+		lineageTag: 6447f656-220c-4087-a637-1e70db0401ec
+		summarizeBy: none
+		sourceColumn: nombre de subgenerica
+
+		annotation SummarizationSetBy = Automatic
+
+	column Estado_corto
+		dataType: string
+		lineageTag: d17e46af-c1c9-4ade-bdaf-c842a86928b9
+		summarizeBy: none
+		sourceColumn: Estado_corto
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'fuente ffto'
+		dataType: string
+		lineageTag: d545387d-31f0-4fa8-bbc9-c0b3bdd3542d
+		summarizeBy: none
+		sourceColumn: fuente ffto
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semanas
+		dataType: string
+		lineageTag: 9586a13e-dab3-46c7-aef3-56a766e50358
+		summarizeBy: none
+		sourceColumn: Semanas
+
+		annotation SummarizationSetBy = Automatic
+
+	column Departamento
+		dataType: string
+		lineageTag: ded68bc2-50c1-4b89-8886-42828ad2b4fd
+		summarizeBy: none
+		sourceColumn: Departamento
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Categoria de Gasto'
+		dataType: string
+		lineageTag: 9d77e7c1-e51e-49ea-a9cb-15f2c0f17589
+		summarizeBy: none
+		sourceColumn: Categoria de Gasto
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_Semanas
+		dataType: int64
+		formatString: 0
+		lineageTag: ee025ece-7c0f-4738-93a2-048e6ee0caa8
+		summarizeBy: sum
+		sourceColumn: ID_Semanas
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Formato_A-a3c6a084-e8d1-4bf7-b306-223f19710386 = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Formato_A_Table = Origen{[Item="Formato_A",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Formato_A_Table,{{"ano_eje", Int64.Type}, {"expediente", Int64.Type}, {"fase", type text}, {"fuente_financ", Int64.Type}, {"ruc", Int64.Type}, {"nombre_proveedor", type text}, {"clasificador", type text}, {"sec_func", Int64.Type}, {"prod_pry", Int64.Type}, {"monto", type number}, {"fecha_autorizacion", type date}, {"Estado", type text}, {"AÑO", Int64.Type}, {"MES", type text}, {"DIA", type text}, {"MESORDEN", Int64.Type}, {"Mes_acortado", type text}, {"generica", type number}, {"nombre de generica", type text}, {"subgenerica", type date}, {"nombre de subgenerica", type text}, {"Estado_corto", type text}, {"fuente ffto", type text}, {"Semanas", type any}, {"Departamento", type text}, {"ID_Semanas", Int64.Type}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

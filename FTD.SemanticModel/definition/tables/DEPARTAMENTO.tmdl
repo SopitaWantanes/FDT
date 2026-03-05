@@ -1,0 +1,100 @@
+table DEPARTAMENTO
+	lineageTag: 14ab2825-8117-44f6-aaaa-948f386a67ac
+
+	column DEPARTAMENTO
+		dataType: string
+		lineageTag: 7c10589d-4d3d-42e3-85a3-969e44329ea6
+		summarizeBy: none
+		sourceColumn: DEPARTAMENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Name.2'
+		dataType: string
+		lineageTag: 9ebe820b-cc93-41d1-bca8-efaa7777a402
+		summarizeBy: none
+		sourceColumn: Name.2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Extension
+		dataType: string
+		lineageTag: 1f0c4038-755b-40d6-a73d-642dbcce1cfe
+		summarizeBy: none
+		sourceColumn: Extension
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date accessed'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5f47f724-172a-44a1-863f-c1e9f7b53538
+		summarizeBy: none
+		sourceColumn: Date accessed
+
+		variation Variación
+			isDefault
+			relationship: 2a55a2a9-f038-4529-a89e-9f51d74578a9
+			defaultHierarchy: LocalDateTable_83db0c19-253d-4eca-818c-21d861c7c27c.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date modified'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 39ac78da-74cb-41f5-b41d-e1d6ccf4d60d
+		summarizeBy: none
+		sourceColumn: Date modified
+
+		variation Variación
+			isDefault
+			relationship: 0fb4757c-2d13-4b31-b122-6c078ce43932
+			defaultHierarchy: LocalDateTable_37a5a85f-1b9f-4c9d-991e-59179f3bbac2.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date created'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: acf27662-15a7-4c91-a02d-4792107e6b8c
+		summarizeBy: none
+		sourceColumn: Date created
+
+		variation Variación
+			isDefault
+			relationship: 2632150b-7f3e-4808-bd4d-53135e277666
+			defaultHierarchy: LocalDateTable_bc5febf9-a108-4b4e-8bc1-150d389f0171.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Folder Path'
+		dataType: string
+		lineageTag: 27382163-bf0f-44d1-bbe7-b1e84b6350a9
+		summarizeBy: none
+		sourceColumn: Folder Path
+
+		annotation SummarizationSetBy = Automatic
+
+	column Escudo
+		dataType: string
+		lineageTag: e0080096-7407-4746-8c75-6fb72cc69267
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: Escudo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition DEPARTAMENTO-99b0b37a-3805-453d-ac86-0fd0d5a878d4 = m
+		mode: import
+		source =
+				let
+				    Origen = Folder.Files("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\DEPARTAMENTO"),
+				    #"Función personalizada invocada" = Table.AddColumn(Origen, "Escudo", each Binario_to_Escudo([Content])),
+				    #"Dividir columna por delimitador" = Table.SplitColumn(#"Función personalizada invocada", "Name", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Name.1", "Name.2"}),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Dividir columna por delimitador",{{"Name.1", type text}, {"Name.2", type text}}),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Tipo cambiado",{{"Name.1", "DEPARTAMENTO"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,50 @@
+table FASES_PRESUPUESTALES
+	lineageTag: 45dd1a67-43d4-4322-a67a-d74dda8334bb
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: 7f3fa88b-3a2b-4a12-b9e0-23fb47b4e823
+		summarizeBy: none
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column FASES_PRESUPUESTALES
+		dataType: string
+		lineageTag: 75cb3edc-226f-42b1-8146-07e57b262146
+		summarizeBy: none
+		sourceColumn: FASES_PRESUPUESTALES
+
+		annotation SummarizationSetBy = Automatic
+
+	column FASE_LARGO = ```
+			
+			
+			SWITCH(true(),
+			FASES_PRESUPUESTALES[FASES_PRESUPUESTALES]="CERTIFICADO", "Certificado",
+			FASES_PRESUPUESTALES[FASES_PRESUPUESTALES]="COMP ANUAL", "Comp Anual",
+			FASES_PRESUPUESTALES[FASES_PRESUPUESTALES]="COMP MENSUAL", "Comp Mensual",
+			FASES_PRESUPUESTALES[FASES_PRESUPUESTALES]="DEVENGADO", "Devengado",
+			FASES_PRESUPUESTALES[FASES_PRESUPUESTALES]="GIRADO", "Girado",
+			FASES_PRESUPUESTALES[FASES_PRESUPUESTALES]="PIM", "PIM",
+			"Otros")
+			
+			
+			```
+		lineageTag: 1321a043-0688-472f-b72f-1efa127091d0
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FASES_PRESUPUESTALES-acc7fea6-7abd-4d83-a524-515352083773 = m
+		mode: import
+		source =
+				let
+				    Origen = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i45WMlTSUXJ2DQrxdPN0dnTxV4rViVYyAon5+wYoOPqFOvqAhYxhQr6ufsEwQROgoItrmKufO0ynKVDE3TMIxjUDcgM8fZViYwE=", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [ID = _t, FASES_PRESUPUESTALES = _t]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Origen,{{"ID", Int64.Type}, {"FASES_PRESUPUESTALES", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

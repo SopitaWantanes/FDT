@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Financial Tracking Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "04687f00-51b5-48f4-b759-05f2802e6937"
+  }
+}

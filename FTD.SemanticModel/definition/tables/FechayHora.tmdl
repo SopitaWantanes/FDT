@@ -1,0 +1,27 @@
+table FechayHora
+	lineageTag: f5d4fdd8-8442-4a54-8b9d-d14e5c5ea771
+
+	column 'Date Last Refreshed'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: b85f007a-9945-485e-a02c-a77d762ac160
+		summarizeBy: none
+		sourceColumn: Date Last Refreshed
+
+		variation Variación
+			isDefault
+			relationship: 49e8fa1f-4311-4072-afbc-3ff5c9803dc0
+			defaultHierarchy: LocalDateTable_c26abaea-0e5e-47fe-bdf4-90c41a8898c2.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FechayHora-253737d3-6aed-476f-baf5-05c90ff36a99 = m
+		mode: import
+		source =
+				let
+				Source = #table(type table[Date Last Refreshed=datetime], {{DateTime.LocalNow()}})
+				in
+				Source
+
+	annotation PBI_ResultType = Table
+

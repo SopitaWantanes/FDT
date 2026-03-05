@@ -1,0 +1,100 @@
+table Programacion
+	lineageTag: b4eeb151-2845-4dc5-bbf3-ba74cc032215
+
+	column CUI
+		dataType: int64
+		formatString: 0
+		lineageTag: 37285992-8018-478f-b198-7047effe8d13
+		summarizeBy: sum
+		sourceColumn: CUI
+
+		annotation SummarizationSetBy = Automatic
+
+	column DPTO
+		dataType: string
+		lineageTag: 8a0739cd-a7ad-435f-90c1-919b91c02cb6
+		summarizeBy: none
+		sourceColumn: DPTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROV
+		dataType: string
+		lineageTag: daeaf519-a1a4-4252-8ec9-cfd79bda6bfd
+		summarizeBy: none
+		sourceColumn: PROV
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRITO
+		dataType: string
+		lineageTag: e5636f61-b7c2-48f4-82b4-10f09154b0fa
+		summarizeBy: none
+		sourceColumn: DISTRITO
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE
+		dataType: string
+		lineageTag: 17d7db86-8a5b-418d-99d7-a774a5037a31
+		summarizeBy: none
+		sourceColumn: NOMBRE
+
+		annotation SummarizationSetBy = Automatic
+
+	column GRUPO
+		dataType: string
+		lineageTag: ccb18460-525b-4760-a2ad-6a5d70b12c72
+		summarizeBy: none
+		sourceColumn: GRUPO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DENOMINACIÒN_INFORME2022
+		dataType: string
+		lineageTag: ce2ae8ba-5167-4b27-82d3-0a9516c2fa09
+		summarizeBy: none
+		sourceColumn: DENOMINACIÒN_INFORME2022
+
+		annotation SummarizationSetBy = Automatic
+
+	column MES
+		dataType: string
+		lineageTag: 455f8cfe-4152-42e2-a160-941d0ed0921f
+		summarizeBy: none
+		sourceColumn: MES
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monto_Programaso_M
+		dataType: double
+		lineageTag: 24d1f6b5-a4e6-4c86-89d0-cc11d8787685
+		summarizeBy: sum
+		sourceColumn: Monto_Programaso_M
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'FUENTE DE FINANCIAMIENTO'
+		dataType: string
+		lineageTag: 3b013ce8-6146-4762-8fd3-fcf6f3166287
+		summarizeBy: none
+		sourceColumn: FUENTE DE FINANCIAMIENTO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Programacion-1b97c6a8-ef37-4ad9-b3ef-761292c2c399 = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Programacion_Table = Origen{[Item="Programacion",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Programacion_Table,{{"CUI", Int64.Type}, {"DPTO", type text}, {"PROV", type text}, {"DISTRITO", type text}, {"NOMBRE", type text}, {"GRUPO", type text}, {"DENOMINACIÒN_INFORME2022", type text}, {"FUENTE DE FINANCIAMIENTO", type text}, {"ENERO", type number}, {"FEBRERO", type number}, {"MARZO", type number}, {"ABRIL", type number}, {"MAYO", type number}, {"JUNIO", type number}, {"JULIO", type number}, {"AGOSTO", type number}, {"SETIEMBRE", type number}, {"OCTUBRE", type number}, {"NOVIEMBRE", type number}, {"DICIEMBRE", type number}}),
+				    #"Columna de anulación de dinamización" = Table.UnpivotOtherColumns(#"Tipo cambiado", {"CUI", "DPTO", "PROV", "DISTRITO", "NOMBRE", "GRUPO", "DENOMINACIÒN_INFORME2022", "FUENTE DE FINANCIAMIENTO"}, "Atributo", "Valor"),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Columna de anulación de dinamización",{{"Valor", "Monto_Programaso_M"}, {"Atributo", "MES"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_ResultType = Table
+

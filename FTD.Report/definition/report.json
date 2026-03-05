@@ -1,0 +1,452 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.1.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY22SU03",
+      "reportVersionAtImport": {
+        "visual": "1.8.68",
+        "report": "2.0.68",
+        "page": "1.3.68"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "PBI_CV_25997FEB_F466_44FA_B562_AC4063283C4C",
+    "Tachometer5514746364715412990001",
+    "ChicletSlicer1448559807354",
+    "htmlContent443BE3AD55E043BF878BED274D3A6855",
+    "simpleImageEBC4593F96F1425FB3D84C5BF02B5075",
+    "ImgViewerVisual1455487926945",
+    "PBI_CV_81BBAD08_3ADD_466C_8819_9FACA21A6B8F"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY22SU03",
+          "path": "BaseThemes/CY22SU03.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "GENERAL_DASHFINANCIERO8416335690089005.jpg",
+          "path": "GENERAL_DASHFINANCIERO8416335690089005.jpg",
+          "type": "Image"
+        },
+        {
+          "name": "LOGO_DASHFINANCIERO865523075720299.png",
+          "path": "LOGO_DASHFINANCIERO865523075720299.png",
+          "type": "Image"
+        },
+        {
+          "name": "Imagen_PIM2965456502273711.png",
+          "path": "Imagen_PIM2965456502273711.png",
+          "type": "Image"
+        },
+        {
+          "name": "Barra2556861219860771.png",
+          "path": "Barra2556861219860771.png",
+          "type": "Image"
+        },
+        {
+          "name": "MODULOPRESUPUESTAL_DASHFINANCI3938414552670293.png",
+          "path": "MODULOPRESUPUESTAL_DASHFINANCI3938414552670293.png",
+          "type": "Image"
+        },
+        {
+          "name": "peru_departamental_simple8169666603375854.json",
+          "path": "peru_departamental_simple8169666603375854.json",
+          "type": "ShapeMap"
+        },
+        {
+          "name": "Barra_progreso_mapa39498313821987807.png",
+          "path": "Barra_progreso_mapa39498313821987807.png",
+          "type": "Image"
+        },
+        {
+          "name": "bolita_de_qochas5696794847859603.png",
+          "path": "bolita_de_qochas5696794847859603.png",
+          "type": "Image"
+        },
+        {
+          "name": "Embudo8503483139041546.png",
+          "path": "Embudo8503483139041546.png",
+          "type": "Image"
+        },
+        {
+          "name": "Glosa_Dash30854963129161783.jpg",
+          "path": "Glosa_Dash30854963129161783.jpg",
+          "type": "Image"
+        },
+        {
+          "name": "Logo_Verde7808805144547437.png",
+          "path": "Logo_Verde7808805144547437.png",
+          "type": "Image"
+        },
+        {
+          "name": "TOP1383160009452684.png",
+          "path": "TOP1383160009452684.png",
+          "type": "Image"
+        },
+        {
+          "name": "Total02058740523740754.png",
+          "path": "Total02058740523740754.png",
+          "type": "Image"
+        },
+        {
+          "name": "Plantilla_proyecto_Master_Dax6637883763893604.jpg",
+          "path": "Plantilla_proyecto_Master_Dax6637883763893604.jpg",
+          "type": "Image"
+        },
+        {
+          "name": "Acumulado_SemanalInversiones6744276584605124.png",
+          "path": "Acumulado_SemanalInversiones6744276584605124.png",
+          "type": "Image"
+        },
+        {
+          "name": "evoluci_n16524877461193688.png",
+          "path": "evoluci_n16524877461193688.png",
+          "type": "Image"
+        },
+        {
+          "name": "Semanaenevaluaci_n5354647473179865.png",
+          "path": "Semanaenevaluaci_n5354647473179865.png",
+          "type": "Image"
+        },
+        {
+          "name": "caratula07533265057406124.png",
+          "path": "caratula07533265057406124.png",
+          "type": "Image"
+        },
+        {
+          "name": "TITULOCARATULA5276149171132578.png",
+          "path": "TITULOCARATULA5276149171132578.png",
+          "type": "Image"
+        },
+        {
+          "name": "SUBTITULOCARATULA21662423914801288.png",
+          "path": "SUBTITULOCARATULA21662423914801288.png",
+          "type": "Image"
+        },
+        {
+          "name": "GeneralNormal6660789453837566.png",
+          "path": "GeneralNormal6660789453837566.png",
+          "type": "Image"
+        },
+        {
+          "name": "Generalalpasar6351779066886916.png",
+          "path": "Generalalpasar6351779066886916.png",
+          "type": "Image"
+        },
+        {
+          "name": "Generalalpresionar5144579995844338.png",
+          "path": "Generalalpresionar5144579995844338.png",
+          "type": "Image"
+        },
+        {
+          "name": "DepartamentoNormal25828200362993936.png",
+          "path": "DepartamentoNormal25828200362993936.png",
+          "type": "Image"
+        },
+        {
+          "name": "Departamentoalpasar23631409619967592.png",
+          "path": "Departamentoalpasar23631409619967592.png",
+          "type": "Image"
+        },
+        {
+          "name": "Departamentoalpresionar515566776036634.png",
+          "path": "Departamentoalpresionar515566776036634.png",
+          "type": "Image"
+        },
+        {
+          "name": "MesesNormal5340993560494725.png",
+          "path": "MesesNormal5340993560494725.png",
+          "type": "Image"
+        },
+        {
+          "name": "Mesesalpasar5615156504162695.png",
+          "path": "Mesesalpasar5615156504162695.png",
+          "type": "Image"
+        },
+        {
+          "name": "Mesesalpresionar14054416141084425.png",
+          "path": "Mesesalpresionar14054416141084425.png",
+          "type": "Image"
+        },
+        {
+          "name": "GlosaNormal9592730710692698.png",
+          "path": "GlosaNormal9592730710692698.png",
+          "type": "Image"
+        },
+        {
+          "name": "Glosaalpasar03859446854412818.png",
+          "path": "Glosaalpasar03859446854412818.png",
+          "type": "Image"
+        },
+        {
+          "name": "Glosaalpresionar5025201563475186.png",
+          "path": "Glosaalpresionar5025201563475186.png",
+          "type": "Image"
+        },
+        {
+          "name": "EvolucionInversionesNormal86078449313749.png",
+          "path": "EvolucionInversionesNormal86078449313749.png",
+          "type": "Image"
+        },
+        {
+          "name": "EvolucionInversionesalpasar5103722893481797.png",
+          "path": "EvolucionInversionesalpasar5103722893481797.png",
+          "type": "Image"
+        },
+        {
+          "name": "EvolucionInversionesalpresiona4697666399972309.png",
+          "path": "EvolucionInversionesalpresiona4697666399972309.png",
+          "type": "Image"
+        },
+        {
+          "name": "EvolucionGastoCorrienteNormal09981321374611629.png",
+          "path": "EvolucionGastoCorrienteNormal09981321374611629.png",
+          "type": "Image"
+        },
+        {
+          "name": "EvolucionGastoCorrientealpasar11149643880025839.png",
+          "path": "EvolucionGastoCorrientealpasar11149643880025839.png",
+          "type": "Image"
+        },
+        {
+          "name": "EvolucionGastoCorrientealpresi5667541394136726.png",
+          "path": "EvolucionGastoCorrientealpresi5667541394136726.png",
+          "type": "Image"
+        },
+        {
+          "name": "GENERAL_DASHFINANCIERO4832009710550622.png",
+          "path": "GENERAL_DASHFINANCIERO4832009710550622.png",
+          "type": "Image"
+        },
+        {
+          "name": "RetornaralMenu3125900506018384.png",
+          "path": "RetornaralMenu3125900506018384.png",
+          "type": "Image"
+        },
+        {
+          "name": "ClasificadoresNormal6534590757453487.png",
+          "path": "ClasificadoresNormal6534590757453487.png",
+          "type": "Image"
+        },
+        {
+          "name": "Clasificadoresalpasar5495483531661596.png",
+          "path": "Clasificadoresalpasar5495483531661596.png",
+          "type": "Image"
+        },
+        {
+          "name": "Clasificadoresalpresionar4390523853679915.png",
+          "path": "Clasificadoresalpresionar4390523853679915.png",
+          "type": "Image"
+        },
+        {
+          "name": "tooltip713344665305548.png",
+          "path": "tooltip713344665305548.png",
+          "type": "Image"
+        },
+        {
+          "name": "tooltip27878499963059011.png",
+          "path": "tooltip27878499963059011.png",
+          "type": "Image"
+        },
+        {
+          "name": "tooltip39424510389890606.png",
+          "path": "tooltip39424510389890606.png",
+          "type": "Image"
+        },
+        {
+          "name": "tooltipTipodeOperacion7375061178716749.png",
+          "path": "tooltipTipodeOperacion7375061178716749.png",
+          "type": "Image"
+        },
+        {
+          "name": "DashboardHistorico44597976250372673.png",
+          "path": "DashboardHistorico44597976250372673.png",
+          "type": "Image"
+        },
+        {
+          "name": "Metricas_Historico763367902574013.png",
+          "path": "Metricas_Historico763367902574013.png",
+          "type": "Image"
+        },
+        {
+          "name": "HistoricoNormal9086382354787419.png",
+          "path": "HistoricoNormal9086382354787419.png",
+          "type": "Image"
+        },
+        {
+          "name": "Historicoalpasar08883895299299494.png",
+          "path": "Historicoalpasar08883895299299494.png",
+          "type": "Image"
+        },
+        {
+          "name": "Historicoalpresionar43575254614111336.png",
+          "path": "Historicoalpresionar43575254614111336.png",
+          "type": "Image"
+        },
+        {
+          "name": "Embudo12410352734932517.png",
+          "path": "Embudo12410352734932517.png",
+          "type": "Image"
+        },
+        {
+          "name": "tooltipdetalleglosa5752703126844001.png",
+          "path": "tooltipdetalleglosa5752703126844001.png",
+          "type": "Image"
+        }
+      ]
+    },
+    {
+      "name": "PBI_CV_25997FEB_F466_44FA_B562_AC4063283C4C",
+      "type": "CustomVisual",
+      "items": [
+        {
+          "name": "PBI_CV_25997FEB_F466_44FA_B562_AC4063283C4C.pbiviz.json",
+          "path": "PBI_CV_25997FEB_F466_44FA_B562_AC4063283C4C.pbiviz.json",
+          "type": "CustomVisualMetadata"
+        }
+      ]
+    },
+    {
+      "name": "Tachometer5514746364715412990001",
+      "type": "CustomVisual",
+      "items": [
+        {
+          "name": "Tachometer5514746364715412990001.pbiviz.json",
+          "path": "Tachometer5514746364715412990001.pbiviz.json",
+          "type": "CustomVisualMetadata"
+        }
+      ]
+    },
+    {
+      "name": "ChicletSlicer1448559807354",
+      "type": "CustomVisual",
+      "items": [
+        {
+          "name": "ChicletSlicer1448559807354.pbiviz.json",
+          "path": "ChicletSlicer1448559807354.pbiviz.json",
+          "type": "CustomVisualMetadata"
+        }
+      ]
+    },
+    {
+      "name": "PBI_CV_94E55AB3_5D45_4B62_A49D_19E2109AA031",
+      "type": "CustomVisual",
+      "items": [
+        {
+          "name": "PBI_CV_94E55AB3_5D45_4B62_A49D_19E2109AA031.pbiviz.json",
+          "path": "PBI_CV_94E55AB3_5D45_4B62_A49D_19E2109AA031.pbiviz.json",
+          "type": "CustomVisualMetadata"
+        }
+      ]
+    },
+    {
+      "name": "htmlContent443BE3AD55E043BF878BED274D3A6855",
+      "type": "CustomVisual",
+      "items": [
+        {
+          "name": "htmlContent443BE3AD55E043BF878BED274D3A6855.pbiviz.json",
+          "path": "htmlContent443BE3AD55E043BF878BED274D3A6855.pbiviz.json",
+          "type": "CustomVisualMetadata"
+        }
+      ]
+    },
+    {
+      "name": "simpleImageEBC4593F96F1425FB3D84C5BF02B5075",
+      "type": "CustomVisual",
+      "items": [
+        {
+          "name": "simpleImageEBC4593F96F1425FB3D84C5BF02B5075.pbiviz.json",
+          "path": "simpleImageEBC4593F96F1425FB3D84C5BF02B5075.pbiviz.json",
+          "type": "CustomVisualMetadata"
+        }
+      ]
+    },
+    {
+      "name": "ImgViewerVisual1455487926945",
+      "type": "CustomVisual",
+      "items": [
+        {
+          "name": "icon.png",
+          "path": "icon.png",
+          "type": "CustomVisualIcon"
+        },
+        {
+          "name": "ImgViewerVisual.js",
+          "path": "ImgViewerVisual.js",
+          "type": "CustomVisualJavascript"
+        },
+        {
+          "name": "ImgViewerVisual.css",
+          "path": "ImgViewerVisual.css",
+          "type": "CustomVisualsCss"
+        }
+      ]
+    },
+    {
+      "name": "PBI_CV_81BBAD08_3ADD_466C_8819_9FACA21A6B8F",
+      "type": "CustomVisual",
+      "items": [
+        {
+          "name": "PBI_CV_81BBAD08_3ADD_466C_8819_9FACA21A6B8F.pbiviz.json",
+          "path": "PBI_CV_81BBAD08_3ADD_466C_8819_9FACA21A6B8F.pbiviz.json",
+          "type": "CustomVisualMetadata"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": false
+  },
+  "slowDataSourceSettings": {
+    "isCrossHighlightingDisabled": false,
+    "isSlicerSelectionsButtonEnabled": false,
+    "isFilterSelectionsButtonEnabled": false,
+    "isFieldWellButtonEnabled": false,
+    "isApplyAllButtonEnabled": false
+  }
+}

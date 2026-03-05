@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "ReportSection709d8f79305452506e45",
+  "displayName": "GLOSA",
+  "displayOption": "FitToPage",
+  "height": 1000,
+  "width": 1550,
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "width": {
+            "expr": {
+              "Literal": {
+                "Value": "346L"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "d8526966be172bd205eb",
+      "target": "c5cb7750ea03d24d072c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "c2858ae4e8751ee84942",
+      "target": "267f3932979eacb172d9",
+      "type": "NoFilter"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+relationship 49e8fa1f-4311-4072-afbc-3ff5c9803dc0
+	joinOnDateBehavior: datePartOnly
+	fromColumn: FechayHora.'Date Last Refreshed'
+	toColumn: LocalDateTable_c26abaea-0e5e-47fe-bdf4-90c41a8898c2.Date
+
+relationship e04e0696-0c30-4005-a0d6-c9910823d97d
+	fromColumn: Certificado.Mes
+	toColumn: Meses.MESES
+
+relationship 0c46dca6-1909-4312-b223-978d39ffa732
+	toCardinality: many
+	fromColumn: Certificado.prod_pry
+	toColumn: Modulo_Presupuestal.prod_pry
+
+relationship 8a264d7d-8ad5-4219-a8f1-4f24c9838d1f
+	fromColumn: Compromiso_Anual.Mes
+	toColumn: Meses.MESES
+
+relationship 791226d3-f7b0-4801-8071-574a0bcdd46f
+	fromColumn: Programacion.MES
+	toColumn: Meses.MESES
+
+relationship 22a03505-6a14-49f1-8a1c-2c29b79574f1
+	fromColumn: Modulo_Presupuestal.Estado
+	toColumn: Estados.ESTADO_LARGO
+
+relationship 786593c8-447d-4c10-a9fb-52fbe3443b68
+	joinOnDateBehavior: datePartOnly
+	fromColumn: ICONOS_ESTADOS.'Date accessed'
+	toColumn: LocalDateTable_d492e2e5-1bac-47f3-aea6-b69dc55e5c54.Date
+
+relationship dd218088-2c55-4cb5-8aee-fa87e35eea08
+	joinOnDateBehavior: datePartOnly
+	fromColumn: ICONOS_ESTADOS.'Date modified'
+	toColumn: LocalDateTable_12b6e3a1-1fdb-4bea-8bc4-a0b990da0877.Date
+
+relationship e139339d-24be-4c77-9ef6-448e3e8b6df7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: ICONOS_ESTADOS.'Date created'
+	toColumn: LocalDateTable_e22984e2-5e66-409b-a713-5787260fc991.Date
+
+relationship b4aac358-ec3d-479f-9d2b-45287c86be83
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: Estados.ESTADO_LARGO
+	toColumn: ICONOS_ESTADOS.'Name.1'
+
+relationship 9fbf022e-7894-4095-b6ce-92dfee165a1b
+	isActive: false
+	fromColumn: Modulo_Presupuestal.fuente_financ
+	toColumn: Fuente_Financiamiento.fuente_financ
+
+relationship de66137a-c719-4352-bbf7-dd78d129660c
+	fromColumn: Qochas.'CODIGO INVERSIÓN'
+	toColumn: Inversiones.CUI
+
+relationship cb158464-0a03-477d-b643-2cee750a8d5e
+	fromColumn: Qochas.Estados
+	toColumn: Estados.ESTADO_LARGO
+
+relationship 8d0dd6ea-1eb7-43e3-a228-d85817dfc53c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Glosa.Fecha_certificación
+	toColumn: LocalDateTable_395eba12-9af2-4824-849d-c3cb902ff509.Date
+
+relationship 3b58c5b3-a4ca-4ff6-a8ae-64e016931400
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Glosa.'Fecha de aprobación del Devengado (FORMATO A)'
+	toColumn: LocalDateTable_5fbdb679-6346-4405-b0bf-7aef1e7c1c20.Date
+
+relationship a0c827ac-0f0d-4a92-b91f-59f6504a2542
+	fromColumn: Glosa.Estado
+	toColumn: Estados.ESTADO_LARGO
+
+relationship 2a55a2a9-f038-4529-a89e-9f51d74578a9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: DEPARTAMENTO.'Date accessed'
+	toColumn: LocalDateTable_83db0c19-253d-4eca-818c-21d861c7c27c.Date
+
+relationship 0fb4757c-2d13-4b31-b122-6c078ce43932
+	joinOnDateBehavior: datePartOnly
+	fromColumn: DEPARTAMENTO.'Date modified'
+	toColumn: LocalDateTable_37a5a85f-1b9f-4c9d-991e-59179f3bbac2.Date
+
+relationship 2632150b-7f3e-4808-bd4d-53135e277666
+	joinOnDateBehavior: datePartOnly
+	fromColumn: DEPARTAMENTO.'Date created'
+	toColumn: LocalDateTable_bc5febf9-a108-4b4e-8bc1-150d389f0171.Date
+
+relationship e0f4603b-4a9d-420a-9ca8-1f3ba1b47db3
+	fromColumn: Modulo_Presupuestal.Departamento
+	toColumn: DEPARTAMENTO.DEPARTAMENTO
+
+relationship 1f4bc241-808e-4d8c-b92b-ce903ebcf778
+	fromColumn: Glosa.Departamento
+	toColumn: DEPARTAMENTO.DEPARTAMENTO
+
+relationship 57e6b95e-fcbe-407f-be76-eecf0a02de2f
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: Compromiso_Anual.prod_pry
+	toColumn: Modulo_Presupuestal.prod_pry
+
+relationship 033f761e-8557-4bbd-a6a7-5c609276ebb2
+	fromColumn: Compromiso_Mensual.Mes
+	toColumn: Meses.MESES
+
+relationship 879b6c79-675b-4e92-badd-e17e33b1d569
+	toCardinality: many
+	fromColumn: Compromiso_Mensual.prod_pry
+	toColumn: Modulo_Presupuestal.prod_pry
+
+relationship f913c235-ef11-405d-b2bd-ce4dfdc66447
+	fromColumn: Devengado.Mes
+	toColumn: Meses.MESES
+
+relationship 93c29d91-4cfb-4f6f-8b33-05e3ead63694
+	toCardinality: many
+	fromColumn: Devengado.prod_pry
+	toColumn: Modulo_Presupuestal.prod_pry
+
+relationship 01907f5c-81c8-49c7-b512-7c2cecd39dca
+	fromColumn: Girado.Mes
+	toColumn: Meses.MESES
+
+relationship 8dd870ea-4d22-425e-a79b-4eca8cf166c2
+	toCardinality: many
+	fromColumn: Girado.prod_pry
+	toColumn: Modulo_Presupuestal.prod_pry
+
+relationship 05f97d2a-1d1b-45e6-8736-778a97beebe7
+	fromColumn: Modulo_Presupuestal.prod_pry
+	toColumn: Inversiones.CUI
+
+relationship bb2e5a3c-3482-4c84-af80-8c5d9c6b03fd
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Formato_A.fecha_autorizacion
+	toColumn: LocalDateTable_47c66eaa-520a-4cd3-aa47-7c5a716c3c7c.Date
+
+relationship 6b936c31-9e4d-458f-ae52-38d8cf84f702
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Formato_A.subgenerica
+	toColumn: LocalDateTable_d69b71d2-16b7-4b08-a968-8add9af2b2e0.Date
+
+relationship 4e5e800b-e74d-4005-ba09-5ae92384a1d8
+	fromColumn: Formato_A.MES
+	toColumn: Meses.MESES
+
+relationship c84ff5d7-a5ce-41db-aae6-a6f07ea43e8a
+	fromColumn: Formato_A.prod_pry
+	toColumn: Inversiones.CUI
+
+relationship 44e47675-32c1-47f6-9a9b-49a1b0694b64
+	fromColumn: Formato_A.Estado
+	toColumn: Estados.ESTADO_LARGO
+
+relationship b5e3bbf3-e456-440f-a6ce-fd3797a07518
+	fromColumn: Formato_A.fuente_financ
+	toColumn: Fuente_Financiamiento.fuente_financ
+
+relationship f20d9237-8458-42af-8909-3b4b8e794d1a
+	fromColumn: Formato_A.Semanas
+	toColumn: Semanas_Unico.Semanas
+
+relationship eada617b-6c52-4c51-8434-72d7f2da9d33
+	fromColumn: Certificado.fuente_financ
+	toColumn: Fuente_Financiamiento.fuente_financ
+
+relationship 1763c735-7b92-4ef4-9954-5947c497dfcc
+	fromColumn: Compromiso_Anual.fuente_financ
+	toColumn: Fuente_Financiamiento.fuente_financ
+
+relationship 71dee14d-ae07-47bd-857d-5c7986b11baa
+	fromColumn: Qochas.REGION
+	toColumn: DEPARTAMENTO.DEPARTAMENTO
+
+relationship cbc7930c-b423-488b-a6e2-e9a6ea37ad13
+	isActive: false
+	fromColumn: Inversiones.ESTADOS
+	toColumn: Estados.ESTADO_LARGO
+
+relationship 6a94da57-c7f4-4d74-9851-88f76fcaba49
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RUBROS_IMAGENES.'Date accessed'
+	toColumn: LocalDateTable_314f4b46-a449-4666-862c-02c60b25c8c4.Date
+
+relationship c04197e9-f420-4667-bc1b-30bfa8a58a32
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RUBROS_IMAGENES.'Date modified'
+	toColumn: LocalDateTable_1888656c-1803-4203-bde4-02cb54570b00.Date
+
+relationship fcd788bd-f97f-4b44-ad91-3500a1d1b028
+	joinOnDateBehavior: datePartOnly
+	fromColumn: RUBROS_IMAGENES.'Date created'
+	toColumn: LocalDateTable_bf0322bf-ca79-4e4c-afa8-d719e26adee7.Date
+
+relationship de7a7cb1-199e-4131-b42e-e502861049ae
+	fromColumn: RUBROS_IMAGENES.'Name.2'
+	toColumn: RUBRO.RUBRO_OGP
+
+relationship cf724c06-e068-44b1-a095-4b890d823feb
+	fromColumn: Glosa.'GLOSA COMBINADA'
+	toColumn: RUBRO.RUBRO_OGP
+
+relationship 61c768ce-d91a-44ee-b855-9417a04f4de3
+	fromColumn: Programacion.DENOMINACIÒN_INFORME2022
+	toColumn: Estados.ESTADO_LARGO
+
+relationship 1a1529cd-fa91-46ba-8b67-455722af51ae
+	fromColumn: Programacion.'FUENTE DE FINANCIAMIENTO'
+	toColumn: Fuente_Financiamiento.FUNTE_FINANCIAMIENTO_COMPLETO
+
+relationship 002749b1-a0df-4cdf-9930-cb204ff06ff5
+	fromColumn: HISTORICO_ANUAL.AÑO
+	toColumn: AÑOS_HISTORICOS.AÑO
+
+relationship 7bd6bba1-b065-4ed0-b1ff-e8b5b2de9899
+	fromColumn: HISTORICO_ANUAL.ESTADO
+	toColumn: ESTADOHISTORICO.ESTADO_LARGO_HISTORICO
+
+relationship 65273faa-9bee-412a-8cc4-b6be27e49b8e
+	fromColumn: HISTORICO_ANUAL.FASE_PRESUPUESTAL
+	toColumn: FASES_PRESUPUESTALES.FASES_PRESUPUESTALES
+
+relationship abe3233a-cc2a-4909-9320-2fdf0218cade
+	fromColumn: HISTORICO_PIM.AÑO
+	toColumn: AÑOS_HISTORICOS.AÑO
+
+relationship c17ae577-7ec0-4bf0-a454-f40eca662b5d
+	fromColumn: HISTORICO_ANUAL.'FUENTE DE FINANCIAMIENTO'
+	toColumn: Fuente_Financiamiento.FUNTE_FINANCIAMIENTO_COMPLETO
+
+relationship adb7f95a-a9e2-4ae6-b681-fbaf9890f8d6
+	fromColumn: HISTORICO_PIM.'FUENTE DE FINANCIAMIENTO'
+	toColumn: Fuente_Financiamiento.FUNTE_FINANCIAMIENTO_COMPLETO
+
+relationship ba40b46c-15d7-4b4c-8284-a1f2ac7def2f
+	fromColumn: HISTORICO_PIM.DEPARTAMENTO
+	toColumn: DEPARTAMENTO_HISTORICO.DEPARTAMENTO_HISTORICO
+
+relationship 3e01d68f-fdd2-47bb-96b5-619577116f4f
+	fromColumn: HISTORICO_ANUAL.DEPARTAMENTO
+	toColumn: DEPARTAMENTO_HISTORICO.DEPARTAMENTO_HISTORICO
+
+relationship dd252ad5-edba-44bb-afaf-9b83e1676c96
+	joinOnDateBehavior: datePartOnly
+	fromColumn: ESTADO_HISTORICO_IMAGEN.'Date accessed'
+	toColumn: LocalDateTable_858aa928-3327-4bbb-8b72-7428a184f9cf.Date
+
+relationship 231f5bdd-37ba-417b-aa34-6065390ee43b
+	joinOnDateBehavior: datePartOnly
+	fromColumn: ESTADO_HISTORICO_IMAGEN.'Date modified'
+	toColumn: LocalDateTable_a2a9e212-5e3d-4e40-b97a-d062a877ad27.Date
+
+relationship e98c8f62-583b-4de4-ab02-6946c97e7e60
+	joinOnDateBehavior: datePartOnly
+	fromColumn: ESTADO_HISTORICO_IMAGEN.'Date created'
+	toColumn: LocalDateTable_673d17b7-7e46-403f-a500-b73b29a31db2.Date
+
+relationship f860c007-414c-4b88-83af-3b0f61280743
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: ESTADOHISTORICO.ESTADO_CORTO_HISTORICO
+	toColumn: ESTADO_HISTORICO_IMAGEN.'ESTADO HISTORICO'
+
+relationship aa7eee4a-90c9-4401-909f-161ce2b72fc0
+	fromColumn: HISTORICO_PIM.ESTADO
+	toColumn: ESTADOHISTORICO.ESTADO_LARGO_HISTORICO
+

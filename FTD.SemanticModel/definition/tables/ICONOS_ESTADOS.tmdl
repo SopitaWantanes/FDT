@@ -1,0 +1,99 @@
+table ICONOS_ESTADOS
+	lineageTag: a85ebb05-8d19-48ae-8eba-11eff2ca1975
+
+	column Extension
+		dataType: string
+		lineageTag: 51c6d2d4-7ca0-4581-86ed-bc7ff2d810de
+		summarizeBy: none
+		sourceColumn: Extension
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date accessed'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 988c5281-eb51-42e7-b19d-78b03ff6f6d0
+		summarizeBy: none
+		sourceColumn: Date accessed
+
+		variation Variación
+			isDefault
+			relationship: 786593c8-447d-4c10-a9fb-52fbe3443b68
+			defaultHierarchy: LocalDateTable_d492e2e5-1bac-47f3-aea6-b69dc55e5c54.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date modified'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 9ef51be0-e377-4911-a745-8180a103014d
+		summarizeBy: none
+		sourceColumn: Date modified
+
+		variation Variación
+			isDefault
+			relationship: dd218088-2c55-4cb5-8aee-fa87e35eea08
+			defaultHierarchy: LocalDateTable_12b6e3a1-1fdb-4bea-8bc4-a0b990da0877.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date created'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 15ed57b5-c584-470e-8d7e-bdfe8f986254
+		summarizeBy: none
+		sourceColumn: Date created
+
+		variation Variación
+			isDefault
+			relationship: e139339d-24be-4c77-9ef6-448e3e8b6df7
+			defaultHierarchy: LocalDateTable_e22984e2-5e66-409b-a713-5787260fc991.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Folder Path'
+		dataType: string
+		lineageTag: 11551f9d-d085-4b1d-bf2f-b00d997ced99
+		summarizeBy: none
+		sourceColumn: Folder Path
+
+		annotation SummarizationSetBy = Automatic
+
+	column Imagen_Estado
+		dataType: string
+		lineageTag: 5c4e1313-67ff-40fe-8008-58d1dce19216
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: Imagen_Estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Name.1'
+		dataType: string
+		lineageTag: 2fbe3724-2465-426f-af6c-f2c076715805
+		summarizeBy: none
+		sourceColumn: Name.1
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Name.2'
+		dataType: string
+		lineageTag: 573f8197-cd12-4e5a-a008-8d490941326f
+		summarizeBy: none
+		sourceColumn: Name.2
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ICONOS_ESTADOS-16424924-c7b7-4fd9-bf58-aee2683ca4a0 = m
+		mode: import
+		source =
+				let
+				    Origen = Folder.Files("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\ICONOS_ESTADOS"),
+				    #"Función personalizada invocada" = Table.AddColumn(Origen, "Imagen_Estado", each Binario_to_Image([Content])),
+				    #"Dividir columna por delimitador" = Table.SplitColumn(#"Función personalizada invocada", "Name", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Name.1", "Name.2"}),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Dividir columna por delimitador",{{"Name.1", type text}, {"Name.2", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,100 @@
+table RUBROS_IMAGENES
+	lineageTag: fba49d97-740e-4e7b-b3ed-879a1d3f7e3c
+
+	column RUBRO
+		dataType: string
+		lineageTag: 8d10687e-7464-4831-9a4c-ad8336272aec
+		summarizeBy: none
+		sourceColumn: RUBRO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Name.2'
+		dataType: string
+		lineageTag: a8b9b6c4-4b8f-4eb5-834d-aa5d19ce2c09
+		summarizeBy: none
+		sourceColumn: Name.2
+
+		annotation SummarizationSetBy = Automatic
+
+	column Extension
+		dataType: string
+		lineageTag: 53ecc83c-f83c-46d9-ba2e-968825706cf1
+		summarizeBy: none
+		sourceColumn: Extension
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date accessed'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c33ff4c3-0d66-48b3-a471-458e27324b20
+		summarizeBy: none
+		sourceColumn: Date accessed
+
+		variation Variación
+			isDefault
+			relationship: 6a94da57-c7f4-4d74-9851-88f76fcaba49
+			defaultHierarchy: LocalDateTable_314f4b46-a449-4666-862c-02c60b25c8c4.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date modified'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 615e4785-245b-418b-b8aa-906b8645b3c0
+		summarizeBy: none
+		sourceColumn: Date modified
+
+		variation Variación
+			isDefault
+			relationship: c04197e9-f420-4667-bc1b-30bfa8a58a32
+			defaultHierarchy: LocalDateTable_1888656c-1803-4203-bde4-02cb54570b00.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Date created'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 9d3eadd0-80c5-4e00-9510-d38a95bff7cb
+		summarizeBy: none
+		sourceColumn: Date created
+
+		variation Variación
+			isDefault
+			relationship: fcd788bd-f97f-4b44-ad91-3500a1d1b028
+			defaultHierarchy: LocalDateTable_bf0322bf-ca79-4e4c-afa8-d719e26adee7.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Folder Path'
+		dataType: string
+		lineageTag: 0ac4e2ba-007f-4162-ab3e-ee35a10e8770
+		summarizeBy: none
+		sourceColumn: Folder Path
+
+		annotation SummarizationSetBy = Automatic
+
+	column RUBRO_IMAGEN
+		dataType: string
+		lineageTag: 2225b1fa-a251-4c74-b9e4-f66285eefe9f
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: RUBRO_IMAGEN
+
+		annotation SummarizationSetBy = Automatic
+
+	partition RUBROS_IMAGENES-84dbd289-9010-452e-965e-4720b4268421 = m
+		mode: import
+		source =
+				let
+				    Origen = Folder.Files("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\RUBROS"),
+				    #"Función personalizada invocada" = Table.AddColumn(Origen, "RUBRO", each Binario_Rubro([Content])),
+				    #"Dividir columna por delimitador" = Table.SplitColumn(#"Función personalizada invocada", "Name", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Name.1", "Name.2"}),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Dividir columna por delimitador",{{"Name.1", type text}, {"Name.2", type text}}),
+				    #"Columnas con nombre cambiado" = Table.RenameColumns(#"Tipo cambiado",{{"RUBRO", "RUBRO_IMAGEN"}, {"Name.1", "RUBRO"}})
+				in
+				    #"Columnas con nombre cambiado"
+
+	annotation PBI_ResultType = Table
+

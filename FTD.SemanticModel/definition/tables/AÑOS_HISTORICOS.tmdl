@@ -1,0 +1,112 @@
+table AÑOS_HISTORICOS
+	lineageTag: 4c6ad818-1b7c-4cf6-b37b-d1536fccb754
+
+	measure DinamicaHistoricotodaslasfases = ```
+			
+			
+			
+			var captura = SELECTEDVALUE(FASES_PRESUPUESTALES[FASES_PRESUPUESTALES],"DEVENGADO")
+			
+			var resultado = SWITCH(true(),
+			
+			captura="CERTIFICADO", [HistoricoAnualCertificado],
+			captura="COMP ANUAL", [HistoricoAnualCompromisoAnual],
+			captura="COMP MENSUAL", [HistoricoAnualCompromisoMensual],
+			captura="DEVENGADO", [HistoricoAnualDevengado],
+			captura="GIRADO", [HistoricoAnualGirado]
+			
+			
+			)
+			RETURN
+			
+			resultado
+			
+			```
+		formatString: #,0
+		lineageTag: f45d879c-ce8f-4368-9f0b-7a3e30f8e704
+
+		changedProperty = FormatString
+
+	measure DinamicaHistoricosoloPIM = ```
+			
+			
+			SUM(HISTORICO_PIM[PIM])
+			
+			```
+		formatString: #,0
+		lineageTag: a02ce192-b6a7-429d-baf5-b8edd80942c5
+
+		changedProperty = FormatString
+
+	measure DinamicaHistoricosoloPIMconSimbolo = ```
+			
+			
+			SUM(HISTORICO_PIM[PIM])
+			
+			```
+		formatString: "S/"\ #,0;-"S/"\ #,0;"S/"\ #,0
+		lineageTag: 283e3f9b-5b43-462c-9ef2-1ab0df627cd1
+
+		changedProperty = FormatString
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-PE"}
+
+	measure DinamicaHistoricotodaslasfasesconsibolos =
+			
+			
+			
+			var captura = SELECTEDVALUE(FASES_PRESUPUESTALES[FASES_PRESUPUESTALES],"DEVENGADO")
+			
+			var resultado = SWITCH(true(),
+			
+			captura="CERTIFICADO", [HistoricoAnualCertificado],
+			captura="COMP ANUAL", [HistoricoAnualCompromisoAnual],
+			captura="COMP MENSUAL", [HistoricoAnualCompromisoMensual],
+			captura="DEVENGADO", [HistoricoAnualDevengado],
+			captura="GIRADO", [HistoricoAnualGirado]
+			
+			
+			)
+			RETURN
+			
+			resultado
+		formatString: "S/"\ #,0;-"S/"\ #,0;"S/"\ #,0
+		lineageTag: 7bd72423-1dad-4357-944f-c28b101fab08
+
+		changedProperty = FormatString
+
+		annotation PBI_FormatHint = {"currencyCulture":"es-PE"}
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: b403fdf6-6ec8-484f-874e-b4ddcd6f7265
+		summarizeBy: count
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column AÑO
+		dataType: int64
+		formatString: 0
+		lineageTag: ceabd165-a0c7-434c-af7c-909a7ddebd02
+		summarizeBy: none
+		sourceColumn: AÑO
+		sortByColumn: ID
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition AÑOS_HISTORICOS-6aa98d94-d821-4fb3-9d26-a3835787d7a4 = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    AÑOS_HISTORICOS_Table = Origen{[Item="AÑOS_HISTORICOS",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(AÑOS_HISTORICOS_Table,{{"ID", Int64.Type}, {"AÑO", Int64.Type}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

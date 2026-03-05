@@ -1,0 +1,35 @@
+table Semanas_Unico
+	lineageTag: a006053b-2769-4561-acd8-5cb92ce31ad0
+
+	column ID
+		dataType: int64
+		formatString: 0
+		lineageTag: b797c55c-1ac9-4bd8-830f-024087ea4500
+		summarizeBy: none
+		sourceColumn: ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Semanas
+		dataType: string
+		lineageTag: 34d30f26-9c34-4d0b-b464-b2d1dc1358d6
+		summarizeBy: none
+		sourceColumn: Semanas
+		sortByColumn: ID
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Semanas_Unico-4be42a6b-da4d-41ff-a164-4ebf436d38ee = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Semanas_Unico_Table = Origen{[Item="Semanas_Unico",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Semanas_Unico_Table,{{"ID", Int64.Type}, {"Semanas", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+

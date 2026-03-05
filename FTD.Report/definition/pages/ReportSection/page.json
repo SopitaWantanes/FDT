@@ -1,0 +1,265 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "ReportSection",
+  "displayName": "GENERAL",
+  "displayOption": "FitToPage",
+  "height": 862,
+  "width": 1600,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "Filter3504fe90a5adec5e4290",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Estados"
+              }
+            },
+            "Property": "ESTADO_CORTO"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "e",
+              "Entity": "Estados",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "e"
+                              }
+                            },
+                            "Property": "ESTADO_CORTO"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "null"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Filtercb1ab9f0a889484b4323",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Fuente_Financiamiento"
+              }
+            },
+            "Property": "fuente ffto"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "Fuente_Financiamiento",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "f"
+                              }
+                            },
+                            "Property": "fuente ffto"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "null"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "objects": {
+    "outspacePane": [
+      {
+        "properties": {
+          "width": {
+            "expr": {
+              "Literal": {
+                "Value": "357L"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "43c932067e4439693564",
+      "target": "1eb5ef10d960edbe3eb9",
+      "type": "NoFilter"
+    },
+    {
+      "source": "43c932067e4439693564",
+      "target": "8e62a4d5e54bb99b8602",
+      "type": "NoFilter"
+    },
+    {
+      "source": "43c932067e4439693564",
+      "target": "2f363f01c091136aa735",
+      "type": "NoFilter"
+    },
+    {
+      "source": "43c932067e4439693564",
+      "target": "02b32557a48ad400e845",
+      "type": "NoFilter"
+    },
+    {
+      "source": "02b32557a48ad400e845",
+      "target": "8a4322fc024504a997ed",
+      "type": "NoFilter"
+    },
+    {
+      "source": "02b32557a48ad400e845",
+      "target": "8c8f9985b6078cb700ca",
+      "type": "NoFilter"
+    },
+    {
+      "source": "02b32557a48ad400e845",
+      "target": "83c662bd3dc608c42040",
+      "type": "NoFilter"
+    },
+    {
+      "source": "02b32557a48ad400e845",
+      "target": "0ebfd710b6c00115062c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "02b32557a48ad400e845",
+      "target": "04fbc7abab3e9a164de4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "02b32557a48ad400e845",
+      "target": "d413b857271e0581d8a0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "02b32557a48ad400e845",
+      "target": "cf8ef3e5a5cc0202dd94",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2f363f01c091136aa735",
+      "target": "8a4322fc024504a997ed",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2f363f01c091136aa735",
+      "target": "8c8f9985b6078cb700ca",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2f363f01c091136aa735",
+      "target": "83c662bd3dc608c42040",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2f363f01c091136aa735",
+      "target": "0ebfd710b6c00115062c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2f363f01c091136aa735",
+      "target": "04fbc7abab3e9a164de4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2f363f01c091136aa735",
+      "target": "d413b857271e0581d8a0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "2f363f01c091136aa735",
+      "target": "cf8ef3e5a5cc0202dd94",
+      "type": "NoFilter"
+    }
+  ]
+}

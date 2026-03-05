@@ -1,0 +1,79 @@
+table Inversiones
+	lineageTag: 5a9d0a79-6d43-4268-a0b9-d8c3f2e4ab1d
+
+	column CUI
+		dataType: string
+		lineageTag: 87f229f2-d22d-48b8-824c-49481796234f
+		summarizeBy: none
+		sourceColumn: CUI
+
+		annotation SummarizationSetBy = Automatic
+
+	column DPTO
+		dataType: string
+		lineageTag: 57707ace-8a14-42b3-9d50-b2b067a3f7ed
+		summarizeBy: none
+		sourceColumn: DPTO
+
+		annotation SummarizationSetBy = Automatic
+
+	column PROV
+		dataType: string
+		lineageTag: bda55d36-74c5-444b-ad35-8c1ec8c3e48e
+		summarizeBy: none
+		sourceColumn: PROV
+
+		annotation SummarizationSetBy = Automatic
+
+	column DISTRITO
+		dataType: string
+		lineageTag: d5fbfd7c-df59-4430-bfd4-5e8b97dd6525
+		summarizeBy: none
+		sourceColumn: DISTRITO
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOMBRE
+		dataType: string
+		lineageTag: 22ae633c-b28b-4f42-970c-ebd8c4e1e4d8
+		summarizeBy: none
+		sourceColumn: NOMBRE
+
+		annotation SummarizationSetBy = Automatic
+
+	column GRUPO
+		dataType: string
+		lineageTag: 5b5e9749-b38b-4047-a46f-54ca07b25ab8
+		summarizeBy: none
+		sourceColumn: GRUPO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DENOMINACIÒN_INFORME2022
+		dataType: string
+		lineageTag: 376166f3-bad5-4aaf-a530-a2ace5ba0b77
+		summarizeBy: none
+		sourceColumn: DENOMINACIÒN_INFORME2022
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADOS
+		dataType: string
+		lineageTag: cf452fb0-ec61-4d23-beac-0513ab899047
+		summarizeBy: none
+		sourceColumn: ESTADOS
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Inversiones-46942ebe-c0af-4af1-878d-9028f1e4c42b = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents("U:\OPPS\OPPS_EP\PRESUPUESTO\POWER BI - EJECUCIÓN PRESUPUESTAL 2022\PowerBI_Financiero.xlsx"), null, true),
+				    Inversiones_Table = Origen{[Item="Inversiones",Kind="Table"]}[Data],
+				    #"Tipo cambiado" = Table.TransformColumnTypes(Inversiones_Table,{{"CUI", type text}, {"DPTO", type text}, {"PROV", type text}, {"DISTRITO", type text}, {"NOMBRE", type text}, {"GRUPO", type text}, {"DENOMINACIÒN_INFORME2022", type text}, {"ESTADOS", type text}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_ResultType = Table
+
